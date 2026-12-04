@@ -1,0 +1,49 @@
+{
+  "section": {
+    "eyebrow": "Proven Academic Excellence",
+    "title": "Empowering Learners Worldwide",
+    "subtitle": "Real numbers reflecting decades of educational excellence and dedicated career progression support."
+  },
+  "stats": [
+    {
+      "id": "stat-programs",
+      "display": "14+",
+      "numericValue": 14,
+      "suffix": "+",
+      "label": "UGC-Entitled Programs",
+      "description": "Accredited master's, bachelor's & executive certifications",
+      "verified": false,
+      "source": "Online Manipal official academic catalog 2024"
+    },
+    {
+      "id": "stat-partners",
+      "display": "650+",
+      "numericValue": 650,
+      "suffix": "+",
+      "label": "Top Hiring Partners",
+      "description": "Global enterprises recruiting Online Manipal alumni",
+      "verified": false,
+      "source": "Corporate relations corporate tie-up registry 2024"
+    },
+    {
+      "id": "stat-sessions",
+      "display": "2,000+",
+      "numericValue": 2000,
+      "suffix": "+",
+      "label": "Live Virtual Sessions",
+      "description": "Interactive faculty-led masterclasses held annually",
+      "verified": false,
+      "source": "LMS academic delivery audit report 2024"
+    },
+    {
+      "id": "stat-placed",
+      "display": "40,000+",
+      "numericValue": 40000,
+      "suffix": "+",
+      "label": "Learners Placed",
+      "description": "Graduates guided to new career milestones",
+      "verified": false,
+      "source": "Annual placement assistance report 2024"
+    }
+  ]
+}

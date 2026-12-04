@@ -1,0 +1,70 @@
+{
+  "section": {
+    "id": "reviews",
+    "eyebrow": "Learner Success Stories",
+    "title": "Hear What Our Learners Say",
+    "subtitle": "Discover how professionals and students across India and 60+ countries accelerated their careers through flexible online education with Manipal."
+  },
+  "testimonials": [
+    {
+      "id": "sample-1",
+      "name": "Sample: Ananya Sharma",
+      "program": "Online MBA — Manipal University Jaipur",
+      "rating": 5,
+      "avatarInitials": "AS",
+      "quote": "Balancing a demanding 50-hour corporate finance workweek with higher studies seemed nearly impossible until I enrolled in MUJ's Online MBA. The weekend live sessions allowed me to directly engage with seasoned industry professors, while the recorded lectures let me revisit complex financial valuation modules at my own pace after work hours. Within three months of graduating, I leveraged the strategic leadership curriculum to secure a promotion to Senior Financial Analyst with a 38% salary revision.",
+      "verified": false,
+      "source": "Sample placeholder text for development demonstration"
+    },
+    {
+      "id": "sample-2",
+      "name": "Sample: Rohan Mehra",
+      "program": "Online MCA — Manipal University Jaipur",
+      "rating": 5,
+      "avatarInitials": "RM",
+      "quote": "I started my tech career in technical support but always aspired to transition into cloud systems architecture. The online MCA program gave me rigorous foundations in modern full-stack engineering, distributed systems, and DevOps pipelines. The virtual cloud sandbox environments were exceptional—we ran live deployments without any local workstation configuration hassles. Online Manipal's dedicated placement mentors conducted mock algorithmic interviews that gave me the confidence to crack my role at a global consulting giant.",
+      "verified": false,
+      "source": "Sample placeholder text for development demonstration"
+    },
+    {
+      "id": "sample-3",
+      "name": "Sample: Priya Nair",
+      "program": "Online M.Sc. Data Science — MAHE",
+      "rating": 5,
+      "avatarInitials": "PN",
+      "quote": "Earning a degree from MAHE—an Institution of Eminence—completely transformed my professional credibility. As a working mother, flexibility was my non-negotiable priority. The learning management system allowed me to structure my study schedule around family responsibilities seamlessly. The curriculum went far beyond surface-level Python scripting; we dove deeply into statistical inferencing, Bayesian models, and deep neural networks supervised by MAHE's world-class faculty. Furthermore, the included Coursera for Campus catalog allowed me to earn complementary certifications from IBM and Google at zero additional tuition expense. It is undoubtedly the highest return on investment education I have experienced in my ten-year career.",
+      "verified": false,
+      "source": "Sample placeholder text for development demonstration"
+    },
+    {
+      "id": "sample-4",
+      "name": "Sample: Vikram Patel",
+      "program": "Online BBA — Manipal University Jaipur",
+      "rating": 5,
+      "avatarInitials": "VP",
+      "quote": "Coming from a family business background, I wanted structured academic knowledge in supply chain optimization, corporate accounting, and modern digital marketing without leaving Ahmedabad. The Online BBA gave me actionable frameworks that I applied to our wholesale supply operations in real-time. The semester exams were conducted smoothly through secure AI-proctored portals, and the student mentor support desk was always responsive to any query within 24 hours.",
+      "verified": false,
+      "source": "Sample placeholder text for development demonstration"
+    },
+    {
+      "id": "sample-5",
+      "name": "Sample: Neha Gupta",
+      "program": "Online BCA — Manipal University Jaipur",
+      "rating": 5,
+      "avatarInitials": "NG",
+      "quote": "Pursuing an online bachelor's degree was a big decision for my parents and me. However, the UGC entitlement, NAAC accreditation, and the prestigious 70-year Manipal legacy gave our family immense confidence. The interactive quizzes, periodic assignments, and live discussion forums made remote learning feel remarkably collaborative. I was able to build a comprehensive GitHub portfolio during my final year capstone project which directly helped me land my first software engineering job.",
+      "verified": false,
+      "source": "Sample placeholder text for development demonstration"
+    },
+    {
+      "id": "sample-6",
+      "name": "Sample: Sameer Khan",
+      "program": "PGCP in Cloud Computing — MAHE",
+      "rating": 5,
+      "avatarInitials": "SK",
+      "quote": "The executive certificate from MAHE delivered focused, high-impact upskilling within 12 months. Covering AWS, Microsoft Azure, and Kubernetes orchestration with practical architectural blueprints enabled me to spearhead our company's multi-cloud migration initiative. The no-cost EMI financing option made the tuition exceptionally manageable.",
+      "verified": false,
+      "source": "Sample placeholder text for development demonstration"
+    }
+  ]
+}

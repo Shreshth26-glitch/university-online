@@ -1,0 +1,754 @@
+{
+  "site": {
+    "name": "Online Manipal",
+    "tagline": "UGC Entitled Online UG & PG Degree Courses",
+    "headline": "Education That Powers Your Ambition",
+    "subtitle": "Earn UGC-entitled online degrees & certificate courses from renowned Manipal universities.",
+    "description": "Flexible, high-quality online degrees and certifications tailored for working professionals and career advancement from renowned Manipal universities.",
+    "url": "https://www.onlinemanipal.com",
+    "campuses": [
+      { "location": "Manipal – Karnataka", "institution": "Manipal Academy of Higher Education" },
+      { "location": "Jaipur – Rajasthan", "institution": "Manipal University Jaipur" },
+      { "location": "Gangtok – Sikkim", "institution": "Sikkim Manipal University" }
+    ],
+    "contact": {
+      "phone": "+91 79966 00444",
+      "tollFree": "1800-102-7608",
+      "email": "admissions@onlinemanipal.com",
+      "supportEmail": "support@onlinemanipal.com",
+      "hours": "Mon - Sat: 9:00 AM - 7:00 PM IST",
+      "address": "Manipal University Jaipur, Dehmi Kalan, Jaipur-Ajmer Expressway, Jaipur, Rajasthan 303007"
+    }
+  },
+  "navigation": {
+    "topBar": {
+      "announcement": "Admissions Open for 2026 Batch | UGC-Entitled & NAAC A++ / A+ Accredited Degrees",
+      "links": [
+        { "label": "Student Portal", "href": "#" },
+        { "label": "Alumni Network", "href": "#" },
+        { "label": "Pay Fee Online", "href": "#" }
+      ]
+    },
+    "mainNav": [
+      { "id": "rankings", "label": "Rankings", "href": "#rankings" },
+      { "id": "why", "label": "Why Us", "href": "#why" },
+      { "id": "benefits", "label": "Benefits", "href": "#benefits" },
+      { "id": "programs", "label": "Programs", "href": "/programs" },
+      { "id": "partners", "label": "Partners", "href": "#partners" },
+      { "id": "reviews", "label": "Reviews", "href": "#reviews" },
+      { "id": "institutions", "label": "Institutions", "href": "#institutions" },
+      { "id": "faqs", "label": "FAQs", "href": "#faqs" }
+    ],
+    "cta": {
+      "label": "Apply Now",
+      "href": "#lead-form"
+    }
+  },
+  "hero": {
+    "badge": "UGC-Entitled Degrees",
+    "title": "Education That Powers Your Ambition",
+    "subtitle": "Online degrees & courses from Manipal universities designed for ambitious learners and working professionals.",
+    "programChips": [
+      "Online MBA",
+      "Online MCA",
+      "Online BBA",
+      "Online BCA",
+      "Online BCom",
+      "Online MSc",
+      "Online MCom",
+      "Online MA"
+    ],
+    "specializations": [
+      "Online MBA in Finance",
+      "Online MBA in Marketing",
+      "Online MBA in HRM",
+      "Online MCA in AI & ML",
+      "Online MBA in Analytics & Data Science",
+      "Online MCA in Cybersecurity",
+      "Online MBA in Operations Management",
+      "Online MBA in Healthcare Management",
+      "Online MCA in Cloud Computing",
+      "Online BBA in Entrepreneurship Management"
+    ],
+    "impactStats": [
+      {
+        "value": "60+",
+        "label": "Countries Represented",
+        "sub": "Students span 2,000+ towns & cities worldwide",
+        "verified": false,
+        "source": "onlinemanipal.com homepage impact stats"
+      },
+      {
+        "value": "200k+",
+        "label": "Learners Empowered",
+        "sub": "Across Manipal online degree programs",
+        "verified": false,
+        "source": "onlinemanipal.com homepage impact stats"
+      },
+      {
+        "value": "93%",
+        "label": "Positive Career ROI",
+        "sub": "Learners report positive career progression",
+        "verified": false,
+        "source": "onlinemanipal.com learner survey report 2024"
+      },
+      {
+        "value": "81%",
+        "label": "Online ≥ On-Campus",
+        "sub": "Students evaluate online equal to or above on-campus",
+        "verified": false,
+        "source": "onlinemanipal.com student survey report 2024"
+      }
+    ]
+  },
+  "trustStrip": {
+    "items": [
+      {
+        "title": "UGC-Entitled & AICTE Approved",
+        "subtitle": "Degrees equal to on-campus qualifications",
+        "icon": "ShieldCheck",
+        "verified": false,
+        "source": "UGC Entitled list under ODL/OL Regulations 2020"
+      },
+      {
+        "title": "Zero-Cost EMI Financing",
+        "subtitle": "Flexible monthly installments from ₹4,000/mo",
+        "icon": "CreditCard",
+        "verified": false,
+        "source": "onlinemanipal.com financing and fee portal"
+      },
+      {
+        "title": "100% Placement Assistance",
+        "subtitle": "40,000+ learners assisted with 500+ hiring partners",
+        "icon": "Briefcase",
+        "verified": false,
+        "source": "onlinemanipal.com placement overview report 2024"
+      },
+      {
+        "title": "200,000+ Alumni Network",
+        "subtitle": "Connect with graduates across Fortune 500 firms",
+        "icon": "Users",
+        "verified": false,
+        "source": "Manipal Education Group alumni directory"
+      },
+      {
+        "title": "Coursera for Campus Included",
+        "subtitle": "10,000+ professional certifications at zero cost",
+        "icon": "GraduationCap",
+        "verified": false,
+        "source": "Online Manipal and Coursera academic partnership"
+      }
+    ]
+  },
+  "rankingsSection": {
+    "sectionId": "rankings",
+    "eyebrow": "Accreditations & Regulatory Entitlements",
+    "title": "Recognized by Apex Government & Global Bodies",
+    "subtitle": "Degrees awarded hold full statutory validity for private employment, civil service examinations, and international study credentials.",
+    "cards": [
+      {
+        "id": "ugc",
+        "logoText": "UGC",
+        "stat": "UGC-Entitled",
+        "title": "Statutory Degree Entitlement",
+        "description": "Entitled by University Grants Commission under Online Programme Regulations.",
+        "verified": false,
+        "source": "UGC Notification F.No. 1-1/2020 (DEB-I)"
+      },
+      {
+        "id": "naac-mahe",
+        "logoText": "NAAC",
+        "stat": "NAAC A++",
+        "title": "MAHE Highest Accreditation",
+        "description": "Awarded the highest grade of excellence for academic and research distinction.",
+        "verified": false,
+        "source": "NAAC 4th Cycle Assessment Certificate for MAHE"
+      },
+      {
+        "id": "naac-muj",
+        "logoText": "NAAC",
+        "stat": "NAAC A+",
+        "title": "MUJ & SMU Accreditation",
+        "description": "Accredited with Grade A+ certifying institutional quality and digital infrastructure.",
+        "verified": false,
+        "source": "NAAC Accreditation peer team report 2021"
+      },
+      {
+        "id": "nirf-mahe",
+        "logoText": "NIRF",
+        "stat": "Rank #4",
+        "title": "Top University in India",
+        "description": "Ranked 4th among all multidisciplinary universities in India by NIRF MoE.",
+        "verified": false,
+        "source": "NIRF India Rankings 2024 - Universities Category"
+      },
+      {
+        "id": "nirf-muj",
+        "logoText": "NIRF",
+        "stat": "Top 100",
+        "title": "Leading Private Institution",
+        "description": "Recognized among the top 100 higher education institutions nationwide.",
+        "verified": false,
+        "source": "NIRF India Rankings 2024 - Overall Category"
+      },
+      {
+        "id": "aicte",
+        "logoText": "AICTE",
+        "stat": "Approved",
+        "title": "All India Council for Technical Education",
+        "description": "Technical, engineering, and managerial curricula fully vetted and approved.",
+        "verified": false,
+        "source": "AICTE Approval Process Handbook (ODL/OL Approval)"
+      },
+      {
+        "id": "wes",
+        "logoText": "WES",
+        "stat": "Recognized",
+        "title": "World Education Services",
+        "description": "Accepted globally across USA, Canada, and European credential verification bodies.",
+        "verified": false,
+        "source": "WES Degree Equivalence Directory guidelines"
+      },
+      {
+        "id": "legacy",
+        "logoText": "70+",
+        "stat": "70+ Years",
+        "title": "Manipal Education Legacy",
+        "description": "Pioneering higher education since 1953 with campuses across four countries.",
+        "verified": false,
+        "source": "Manipal Foundation corporate archive"
+      }
+    ]
+  },
+  "whySection": {
+    "sectionId": "why",
+    "eyebrow": "Why Online Manipal",
+    "title": "Education Built for Ambitious Working Professionals",
+    "subtitle": "Engineered for maximum career mobility, academic rigor, and complete personal scheduling flexibility.",
+    "cards": [
+      {
+        "id": "top-degrees",
+        "icon": "Award",
+        "title": "Degrees from Renowned Universities",
+        "description": "Earn recognized degrees from MAHE (NAAC A++), MUJ, and SMU (NAAC A+), matching on-campus academic standing.",
+        "verified": false,
+        "source": "onlinemanipal.com/the-manipal-advantage"
+      },
+      {
+        "id": "coursera",
+        "icon": "BookOpen",
+        "title": "Learn with Coursera for Campus",
+        "description": "Complimentary access to 10,000+ courses and professional certificates from top universities and tech enterprises.",
+        "verified": false,
+        "source": "onlinemanipal.com Coursera campus program agreement"
+      },
+      {
+        "id": "scholarships",
+        "icon": "Sparkles",
+        "title": "Scholarships Up to 30%",
+        "description": "Tuition waivers available for defense personnel, academic merit, divyang learners, and Manipal alumni.",
+        "verified": false,
+        "source": "Online Manipal scholarship criteria guidelines 2024-2025"
+      },
+      {
+        "id": "placements",
+        "icon": "Briefcase",
+        "title": "Dedicated Placement Assistance",
+        "description": "Receive personalized portfolio clinics, mock technical interviews, and direct corporate recruitment access.",
+        "verified": false,
+        "source": "Online Manipal career services charter"
+      },
+      {
+        "id": "financing",
+        "icon": "CreditCard",
+        "title": "No-Cost EMI & Semester Plans",
+        "description": "Accessible education with 0% interest monthly financing and flexible semester-by-semester fee payment.",
+        "verified": false,
+        "source": "Online Manipal fee financing partners"
+      },
+      {
+        "id": "alumni",
+        "icon": "Users",
+        "title": "2,00,000+ Alumni Status",
+        "description": "Graduate with official Manipal alumni credentials and gain lifelong access to global chapter networks.",
+        "verified": false,
+        "source": "Manipal University Jaipur & MAHE alumni records"
+      }
+    ]
+  },
+  "benefitsSection": {
+    "sectionId": "benefits",
+    "eyebrow": "Learner Experience",
+    "title": "Everything You Need to Succeed While Working",
+    "subtitle": "Our digital learning ecosystem is tailored to empower career advancement without sacrificing your existing income.",
+    "ctaText": "Apply Now",
+    "items": [
+      {
+        "id": "self-paced",
+        "icon": "Laptop",
+        "title": "100% Online & Self-Paced Modules",
+        "description": "Access HD recorded lectures, reading materials, and virtual assessments 24/7 on mobile, tablet, or desktop.",
+        "verified": false,
+        "source": "Online Manipal LMS learning specifications"
+      },
+      {
+        "id": "live-classes",
+        "icon": "Video",
+        "title": "Live Interactive Weekend Classes",
+        "description": "Engage with campus professors, debate real-world case studies, and clear doubts in scheduled weekend clinics.",
+        "verified": false,
+        "source": "Academic delivery calendar 2024"
+      },
+      {
+        "id": "cloud-labs",
+        "icon": "Terminal",
+        "title": "Hands-On Virtual Cloud Labs",
+        "description": "Practice coding in Python, R, Java, and SQL directly in pre-configured, browser-based sandbox environments.",
+        "verified": false,
+        "source": "Online Manipal tech stack documentation"
+      },
+      {
+        "id": "exams",
+        "icon": "ShieldCheck",
+        "title": "Remote-Proctored Secure Exams",
+        "description": "Appear for end-semester exams from the comfort of home via AI-assisted remote proctoring technology.",
+        "verified": false,
+        "source": "Online Manipal examination controller guidelines"
+      },
+      {
+        "id": "mentors",
+        "icon": "UserCheck",
+        "title": "Dedicated Academic & Career Mentors",
+        "description": "Receive individual guidance on thesis selection, elective combinations, and industry portfolio development.",
+        "verified": false,
+        "source": "Learner support services handbook"
+      },
+      {
+        "id": "campus-immersion",
+        "icon": "Building",
+        "title": "Optional Campus Immersion Events",
+        "description": "Experience university life firsthand through voluntary on-campus hackathons, convocations, and peer meetups.",
+        "verified": false,
+        "source": "onlinemanipal.com campus immersion calendar"
+      }
+    ]
+  },
+  "leadForm": {
+    "title": "Enquire For Admission",
+    "subtitle": "Talk to our senior academic counsellors to find the right degree, evaluate eligibility, and explore scholarship options.",
+    "fields": {
+      "fullName": {
+        "label": "Full Name",
+        "placeholder": "Enter your full name"
+      },
+      "mobile": {
+        "label": "Mobile Number",
+        "placeholder": "10-digit mobile number",
+        "prefix": "+91"
+      },
+      "email": {
+        "label": "Email Address",
+        "placeholder": "name@example.com"
+      },
+      "program": {
+        "label": "Select Degree / Course",
+        "placeholder": "Choose your course of interest",
+        "options": [
+          { "value": "mba-muj", "label": "Online MBA – Manipal University Jaipur" },
+          { "value": "mba-mahe", "label": "Online MBA – MAHE (Working Professionals)" },
+          { "value": "mca-muj", "label": "Online MCA – Manipal University Jaipur" },
+          { "value": "msc-ds-mahe", "label": "Online M.Sc in Data Science – MAHE" },
+          { "value": "mcom-muj", "label": "Online M.Com – Manipal University Jaipur" },
+          { "value": "ma-jmc-muj", "label": "Online MA (Journalism & Mass Comm) – MUJ" },
+          { "value": "bba-muj", "label": "Online BBA – Manipal University Jaipur" },
+          { "value": "bca-muj", "label": "Online BCA – Manipal University Jaipur" },
+          { "value": "bcom-muj", "label": "Online B.Com – Manipal University Jaipur" },
+          { "value": "pgcp-cloud-computing-mahe", "label": "PGCP in Cloud Computing – MAHE" },
+          { "value": "pgcp-data-science-mahe", "label": "PGCP in Data Science & ML – MAHE" },
+          { "value": "pgcp-fintech-muj", "label": "PGCP in FinTech – MUJ" }
+        ]
+      },
+      "consent": {
+        "label": "I authorize Online Manipal representatives to contact me via Call, SMS, WhatsApp, or Email regarding admissions and degree programs."
+      }
+    },
+    "submitButton": "Request A Callback",
+    "submittingButton": "Submitting details...",
+    "successMessage": {
+      "title": "Inquiry Submitted Successfully!",
+      "description": "Thank you for connecting with Online Manipal. An expert academic counsellor will call you shortly to assist with syllabus, eligibility, and scholarship details."
+    },
+    "errorMessage": {
+      "title": "Submission Failed",
+      "description": "An unexpected error occurred. Please verify your details and try again."
+    }
+  },
+  "coursesSection": {
+    "sectionId": "courses",
+    "badge": "Top Online Courses",
+    "title": "Explore Our UGC-Entitled Online Degrees",
+    "subtitle": "Learn from distinguished faculty, acquire job-ready skills, and earn recognized degrees without putting your career on pause.",
+    "tabs": ["Masters", "Bachelors", "Certifications"],
+    "courses": [
+      {
+        "id": "mba-mahe",
+        "level": "Masters",
+        "name": "Master of Business Administration (MBA)",
+        "university": "Manipal Academy of Higher Education",
+        "tag": "Top Ranked",
+        "subtag": "For Working Professionals",
+        "rating": "4.9",
+        "duration": "24 months",
+        "fee": "INR 2,92,000",
+        "perSemester": "₹73,000 / sem",
+        "eligibility": "Bachelor's degree with min 50% marks",
+        "highlights": ["Institution of Eminence degree", "Live weekend executive masterclasses", "Specializations in BFSI, IT & FinTech"],
+        "verified": false,
+        "source": "onlinemanipal.com course listing"
+      },
+      {
+        "id": "mba-muj",
+        "level": "Masters",
+        "name": "Master of Business Administration (MBA)",
+        "university": "Manipal University Jaipur",
+        "tag": "Most Popular",
+        "subtag": "Super/Dual Specialization",
+        "rating": "4.9",
+        "duration": "24 months",
+        "fee": "INR 1,84,000",
+        "perSemester": "₹46,000 / sem",
+        "eligibility": "10+2+3 Bachelor's degree (min 50% marks)",
+        "highlights": ["13 in-demand specializations", "Dual specialization options", "Coursera for Campus access included"],
+        "verified": false,
+        "source": "onlinemanipal.com course listing"
+      },
+      {
+        "id": "mca-muj",
+        "level": "Masters",
+        "name": "Master of Computer Applications (MCA)",
+        "university": "Manipal University Jaipur",
+        "tag": "Most Popular",
+        "subtag": "In-Demand Specializations",
+        "rating": "4.8",
+        "duration": "24 months",
+        "fee": "INR 1,64,000",
+        "perSemester": "₹41,000 / sem",
+        "eligibility": "Graduation with Mathematics at 10+2 or degree",
+        "highlights": ["AI & ML, Cloud Computing electives", "Virtual Cloud Labs & Github projects", "100% placement support"],
+        "verified": false,
+        "source": "onlinemanipal.com course listing"
+      },
+      {
+        "id": "mca-mahe",
+        "level": "Masters",
+        "name": "Master of Computer Applications (MCA)",
+        "university": "Manipal Academy of Higher Education",
+        "tag": "Top Ranked",
+        "subtag": "For Working Professionals",
+        "rating": "4.7",
+        "duration": "24 months",
+        "fee": "INR 2,20,000",
+        "perSemester": "₹55,000 / sem",
+        "eligibility": "BCA / BSc IT or graduation with Math/Stats",
+        "highlights": ["Software Architecture & Distributed Systems", "Global industry mentors", "NAAC A++ institution"],
+        "verified": false,
+        "source": "onlinemanipal.com course listing"
+      },
+      {
+        "id": "msc-ds-mahe",
+        "level": "Masters",
+        "name": "Master of Science in Data Science (M.Sc)",
+        "university": "Manipal Academy of Higher Education",
+        "tag": "Top Ranked",
+        "subtag": "High Career Growth",
+        "rating": "4.8",
+        "duration": "24 months",
+        "fee": "INR 2,80,000",
+        "perSemester": "₹70,000 / sem",
+        "eligibility": "Bachelor's degree with Math, Statistics, or Computer Science",
+        "highlights": ["Python, R, Big Data & Neural Networks", "Real-world capstones & Kaggle tracks", "Faculty from Dept of Data Science"],
+        "verified": false,
+        "source": "onlinemanipal.com course listing"
+      },
+      {
+        "id": "mba-smu",
+        "level": "Masters",
+        "name": "Master of Business Administration (MBA)",
+        "university": "Sikkim Manipal University",
+        "tag": "Trending",
+        "subtag": "Dual Specialization",
+        "rating": "4.5",
+        "duration": "24 months",
+        "fee": "INR 1,20,000",
+        "perSemester": "₹30,000 / sem",
+        "eligibility": "Bachelor's degree with min 50% marks",
+        "highlights": ["Affordable fee structure with EMI", "Dual Specialization in Marketing & Finance", "20+ years education legacy"],
+        "verified": false,
+        "source": "onlinemanipal.com course listing"
+      },
+      {
+        "id": "bba-muj",
+        "level": "Bachelors",
+        "name": "Bachelor of Business Administration (BBA)",
+        "university": "Manipal University Jaipur",
+        "tag": "Most Popular",
+        "subtag": "Undergraduate Foundation",
+        "rating": "4.8",
+        "duration": "36 months",
+        "fee": "INR 1,44,000",
+        "perSemester": "₹24,000 / sem",
+        "eligibility": "10+2 from recognized board (min 45% marks)",
+        "highlights": ["Entrepreneurship & Marketing tracks", "Case studies & virtual business simulations", "Easy EMI from ₹4,000/month"],
+        "verified": false,
+        "source": "onlinemanipal.com course listing"
+      },
+      {
+        "id": "bca-muj",
+        "level": "Bachelors",
+        "name": "Bachelor of Computer Applications (BCA)",
+        "university": "Manipal University Jaipur",
+        "tag": "High Demand",
+        "subtag": "Industry Aligned",
+        "rating": "4.8",
+        "duration": "36 months",
+        "fee": "INR 1,44,000",
+        "perSemester": "₹24,000 / sem",
+        "eligibility": "10+2 in any stream from recognized board",
+        "highlights": ["Full-Stack development & modern databases", "Programming in C, Python, Java", "Free Coursera certification access"],
+        "verified": false,
+        "source": "onlinemanipal.com course listing"
+      },
+      {
+        "id": "bcom-muj",
+        "level": "Bachelors",
+        "name": "Bachelor of Commerce (B.Com)",
+        "university": "Manipal University Jaipur",
+        "tag": "Career Foundation",
+        "subtag": "Finance & Taxation",
+        "rating": "4.6",
+        "duration": "36 months",
+        "fee": "INR 99,000",
+        "perSemester": "₹16,500 / sem",
+        "eligibility": "10+2 from recognized board",
+        "highlights": ["Corporate accounting & Auditing", "Banking and Financial services curriculum", "Cost-effective semester fees"],
+        "verified": false,
+        "source": "onlinemanipal.com course listing"
+      },
+      {
+        "id": "cert-ds",
+        "level": "Certifications",
+        "name": "Post Graduate Certificate in Data Science",
+        "university": "Manipal Academy of Higher Education",
+        "tag": "Executive Certificate",
+        "subtag": "Fast-Track",
+        "rating": "4.7",
+        "duration": "12 months",
+        "fee": "INR 1,30,000",
+        "perSemester": "₹65,000 / sem",
+        "eligibility": "Bachelor's degree with Math or Engineering background",
+        "highlights": ["Machine Learning & Predictive Modeling", "Industry datasets & mentorship", "MAHE certificate of completion"],
+        "verified": false,
+        "source": "onlinemanipal.com course listing"
+      }
+    ]
+  },
+  "institutionsSection": {
+    "sectionId": "institutions",
+    "badge": "Our Universities",
+    "title": "Shape Your Future with Our Top-Ranked Universities",
+    "subtitle": "Online Manipal brings together India's most prestigious academic institutions under one unified learning umbrella.",
+    "universities": [
+      {
+        "id": "muj",
+        "name": "Manipal University Jaipur",
+        "location": "Jaipur, Rajasthan",
+        "badge": "Ranks 3rd Amongst All Private Universities",
+        "accreditation": "NAAC A+ Grade | UGC-Entitled | AICTE Approved",
+        "description": "Known for excellence in contemporary curricula, MUJ delivers multidisciplinary online UG and PG programs designed to propel professional careers.",
+        "highlights": ["Ranked in NIRF Top 100", "State-of-the-art virtual LMS", "13+ MBA specializations"],
+        "verified": false,
+        "source": "NIRF 2024 & NAAC certification record"
+      },
+      {
+        "id": "mahe",
+        "name": "Manipal Academy of Higher Education",
+        "location": "Manipal, Karnataka",
+        "badge": "Institution of Eminence (IoE)",
+        "accreditation": "NAAC A++ Grade | NIRF Ranked #4 | Globally Ranked",
+        "description": "Conferred the prestigious Institution of Eminence status by the Government of India, MAHE is recognized globally for pioneering research and professional leadership.",
+        "highlights": ["Institution of Eminence", "NIRF Top 5 University", "Degrees for working professionals"],
+        "verified": false,
+        "source": "Ministry of Education IoE notification & NIRF 2024"
+      },
+      {
+        "id": "smu",
+        "name": "Sikkim Manipal University",
+        "location": "Gangtok, Sikkim",
+        "badge": "20+ Years Legacy in Distance Education",
+        "accreditation": "NAAC A+ Grade | UGC Recognized",
+        "description": "A pioneering leader in accessible, flexible higher education with over two decades of delivering career-focused learning across every state in India.",
+        "highlights": ["Affordable fee structures", "Dual specializations", "Dedicated student support"],
+        "verified": false,
+        "source": "SMU charter & UGC recognition"
+      }
+    ]
+  },
+  "placementsSection": {
+    "sectionId": "placements",
+    "badge": "Career Services",
+    "title": "Experience 100% Placement Assistance For Your Career Success",
+    "subtitle": "Unlock your career potential with job-ready skill sessions, portfolio reviews, and direct corporate recruitment pipelines.",
+    "stats": [
+      { "value": "40,000+", "label": "Learners Offered Placement Assistance", "verified": false, "source": "Corporate relations placement report 2024" },
+      { "value": "25,000+", "label": "Opportunities Created", "verified": false, "source": "Placement drive audit 2024" },
+      { "value": "500+", "label": "Hiring Partners", "verified": false, "source": "Corporate tie-up directory" },
+      { "value": "2,500+", "label": "Offers Received", "verified": false, "source": "Annual recruitment report 2024" }
+    ],
+    "recruiters": [
+      "Amazon", "Deloitte", "Microsoft", "Accenture", "Infosys", "Wipro", 
+      "Capgemini", "Tata Consultancy Services", "HDFC Bank", "ICICI Bank", 
+      "EY", "KPMG", "IBM", "Cognizant"
+    ]
+  },
+  "testimonialsSection": {
+    "sectionId": "testimonials",
+    "badge": "Student Testimonials",
+    "title": "Real Stories, Real Impact",
+    "subtitle": "Hear directly from working professionals, entrepreneurs, and graduates who transformed their careers through Online Manipal.",
+    "stories": [
+      {
+        "name": "Lalysa Basnet",
+        "course": "Online BCA",
+        "university": "Manipal University Jaipur",
+        "role": "Robotics Engineer",
+        "quote": "As a robotics engineer working with industrial robots, it is necessary to have a strong base in programming languages like C++, Python, & debugging technique. Hence, I chose Online BCA from Manipal University Jaipur because MUJ has been known to have a great course curriculum. It has provided me with all the skills I have wanted to gain and more!",
+        "verified": false,
+        "source": "onlinemanipal.com learner testimonial video transcript"
+      },
+      {
+        "name": "Dr Shiva Shankar Bhadra",
+        "course": "Online MBA",
+        "university": "Manipal Academy of Higher Education",
+        "role": "Healthcare Executive",
+        "quote": "I initially believed that online education would not offer the same quality as traditional learning, but MAHE Online completely changed my perspective. The learning experience here has been engaging and enriching, with an industry-oriented curriculum that truly prepares students for the professional world.",
+        "verified": false,
+        "source": "onlinemanipal.com learner testimonial video transcript"
+      },
+      {
+        "name": "Strela Thounaojam Luwang",
+        "course": "Online BBA",
+        "university": "Manipal University Jaipur",
+        "role": "Model & Entrepreneur",
+        "quote": "My true passion lies in modelling. So I chose an online degree to balance my modelling career and my academics. This degree is very convenient for me, in terms of time and studies. Also, the reason I chose BBA is because I come from a business family and I plan to scale my own enterprise in the future.",
+        "verified": false,
+        "source": "onlinemanipal.com learner testimonial video transcript"
+      },
+      {
+        "name": "Ruark Gordon",
+        "course": "Online MBA",
+        "university": "Manipal Academy of Higher Education",
+        "role": "Senior Consultant",
+        "quote": "The curriculum was pragmatic and immediately applicable to my corporate duties. Being able to access recorded modules anytime and join live weekend discussions made it possible to earn a premier degree without compromising my professional responsibilities.",
+        "verified": false,
+        "source": "onlinemanipal.com learner testimonial video transcript"
+      }
+    ]
+  },
+  "faqsSection": {
+    "sectionId": "faqs",
+    "badge": "FAQs",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Have questions? Find quick answers about admissions, degrees, exams, and approvals.",
+    "faqs": [
+      {
+        "question": "What is Online Manipal?",
+        "answer": "Online Manipal is the official online learning platform for renowned Manipal universities including Manipal Academy of Higher Education (MAHE), Manipal University Jaipur (MUJ), and Sikkim Manipal University (SMU). It delivers 100% online, UGC-entitled undergraduate and postgraduate degrees and certificates designed for working professionals and career changers."
+      },
+      {
+        "question": "Are online degrees at Online Manipal UGC approved?",
+        "answer": "Yes. All online degree programs offered through Online Manipal are fully entitled by the University Grants Commission (UGC) under the UGC (Open and Distance Learning Programmes and Online Programmes) Regulations. Degrees awarded carry identical academic validity to on-campus degrees and are fully accepted for government jobs, private employment, and higher studies abroad."
+      },
+      {
+        "question": "How is an online degree program different from a distance education program?",
+        "answer": "Unlike traditional distance education which relies largely on printed material and self-study, an online degree program offers an interactive digital campus. Learners participate in live interactive weekend lectures, 24/7 access to digital e-libraries and recorded sessions, virtual cloud labs, faculty office hours, collaborative discussion boards, and remote-proctored online examinations."
+      },
+      {
+        "question": "Are online degree programs from Manipal universities recognized and valid in India?",
+        "answer": "Yes, absolutely. By virtue of UGC entitlement and AICTE approvals, degrees awarded by Manipal University Jaipur, MAHE, and Sikkim Manipal University are fully recognized across government departments, public sector undertakings (PSUs), corporate enterprises, and foreign credential evaluators like WES (World Education Services) for USA and Canada."
+      },
+      {
+        "question": "What are the benefits of pursuing online degree programs from Manipal universities?",
+        "answer": "Key benefits include: learning from distinguished faculty with a 70+ year legacy; full flexibility to balance career and study; 100% placement assistance with 500+ corporate recruiters; complimentary access to Coursera for Campus (10,000+ certifications); affordable semester fees with no-cost EMI; and official Manipal alumni status upon graduation."
+      }
+    ]
+  },
+  "footer": {
+    "campuses": [
+      { "location": "Manipal – Karnataka", "sub": "Manipal Academy of Higher Education" },
+      { "location": "Jaipur – Rajasthan", "sub": "Manipal University Jaipur" },
+      { "location": "Gangtok – Sikkim", "sub": "Sikkim Manipal University" }
+    ],
+    "about": {
+      "title": "Online Manipal",
+      "description": "Online Manipal empowers students and working professionals worldwide with UGC-entitled degrees from top-ranked Manipal institutions, building upon a 70+ year legacy of academic excellence.",
+      "legacy": "Building upon 70+ years of educational distinction."
+    },
+    "columns": [
+      {
+        "title": "Online Degrees",
+        "links": [
+          { "label": "All Online Programs", "href": "/programs" },
+          { "label": "Online MBA Degree", "href": "/programs/online-mba-muj" },
+          { "label": "Online MCA Degree", "href": "/programs/online-mca-muj" },
+          { "label": "Online BBA Degree", "href": "/programs/online-bba-muj" },
+          { "label": "Online BCA Degree", "href": "/programs/online-bca-muj" },
+          { "label": "Online B.Com Degree", "href": "/programs/online-bcom-muj" },
+          { "label": "Online M.Com Degree", "href": "/programs/online-mcom-muj" },
+          { "label": "Online M.Sc Data Science", "href": "/programs/online-msc-data-science-mahe" }
+        ]
+      },
+      {
+        "title": "Top Specializations",
+        "links": [
+          { "label": "MBA in Finance", "href": "/programs/online-mba-muj#specialisations" },
+          { "label": "MBA in Marketing", "href": "/programs/online-mba-muj#specialisations" },
+          { "label": "MBA in HRM", "href": "/programs/online-mba-muj#specialisations" },
+          { "label": "MCA in AI & Machine Learning", "href": "/programs/online-mca-muj#specialisations" },
+          { "label": "MCA in Cloud Computing", "href": "/programs/online-mca-muj#specialisations" },
+          { "label": "PGCP in Data Science & ML", "href": "/programs/pgcp-data-science-mahe" },
+          { "label": "BBA in Entrepreneurship", "href": "/programs/online-bba-muj#specialisations" },
+          { "label": "BCA in Cloud & Security", "href": "/programs/online-bca-muj#specialisations" }
+        ]
+      },
+      {
+        "title": "Our Universities",
+        "links": [
+          { "label": "Manipal University Jaipur (MUJ)", "href": "/#institutions" },
+          { "label": "Manipal Academy of Higher Education (MAHE)", "href": "/#institutions" },
+          { "label": "Sikkim Manipal University (SMU)", "href": "/#institutions" },
+          { "label": "UGC Entitlement & Approvals", "href": "/#rankings" },
+          { "label": "NIRF & NAAC Rankings", "href": "/#rankings" }
+        ]
+      },
+      {
+        "title": "Student Resources",
+        "links": [
+          { "label": "Hiring Partners", "href": "/#partners" },
+          { "label": "Learner Reviews", "href": "/#reviews" },
+          { "label": "Why Online Manipal", "href": "/#why" },
+          { "label": "Benefits & LMS", "href": "/#benefits" },
+          { "label": "Enquire For Admission", "href": "/#lead-form" },
+          { "label": "Help Center & FAQs", "href": "/#faqs" }
+        ]
+      }
+    ],
+    "compliance": "Disclaimer: All online degree and certificate programs offered via the Online Manipal platform are entitled by the University Grants Commission (UGC) and approved by respective statutory bodies under applicable Open and Distance Learning and Online Education guidelines.",
+    "copyright": "© 2026 Online Manipal. ALL RIGHTS RESERVED.",
+    "bottomLinks": [
+      { "label": "Privacy Policy", "href": "#" },
+      { "label": "Terms of Service", "href": "#" },
+      { "label": "Refund & Cancellation Policy", "href": "#" },
+      { "label": "UGC Entitlement Compliance", "href": "#" }
+    ]
+  }
+}

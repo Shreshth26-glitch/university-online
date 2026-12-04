@@ -1,0 +1,30 @@
+{
+  "section": {
+    "id": "partners",
+    "eyebrow": "Career Opportunities & Industry Network",
+    "title": "Leading Organizations Hiring Our Graduates",
+    "subtitle": "Over 500+ global enterprises and leading domestic firms actively recruit Online Manipal graduates across management, computer science, and data disciplines."
+  },
+  "partners": [
+    { "id": "amazon", "name": "Amazon", "category": "Technology & E-Commerce", "verified": false, "source": "onlinemanipal.com hiring partners catalog 2024" },
+    { "id": "deloitte", "name": "Deloitte", "category": "Consulting & Advisory", "verified": false, "source": "onlinemanipal.com hiring partners catalog 2024" },
+    { "id": "microsoft", "name": "Microsoft", "category": "Technology & Cloud", "verified": false, "source": "onlinemanipal.com hiring partners catalog 2024" },
+    { "id": "accenture", "name": "Accenture", "category": "IT & Strategy", "verified": false, "source": "onlinemanipal.com hiring partners catalog 2024" },
+    { "id": "infosys", "name": "Infosys", "category": "Enterprise Technology", "verified": false, "source": "onlinemanipal.com hiring partners catalog 2024" },
+    { "id": "wipro", "name": "Wipro", "category": "Technology & Consulting", "verified": false, "source": "onlinemanipal.com hiring partners catalog 2024" },
+    { "id": "capgemini", "name": "Capgemini", "category": "Digital Services", "verified": false, "source": "onlinemanipal.com hiring partners catalog 2024" },
+    { "id": "tcs", "name": "Tata Consultancy Services", "category": "Global IT Services", "verified": false, "source": "onlinemanipal.com hiring partners catalog 2024" },
+    { "id": "hdfc-bank", "name": "HDFC Bank", "category": "Banking & Financial Services", "verified": false, "source": "onlinemanipal.com hiring partners catalog 2024" },
+    { "id": "icici-bank", "name": "ICICI Bank", "category": "Banking & Financial Services", "verified": false, "source": "onlinemanipal.com hiring partners catalog 2024" },
+    { "id": "ey", "name": "EY (Ernst & Young)", "category": "Assurance & Consulting", "verified": false, "source": "onlinemanipal.com hiring partners catalog 2024" },
+    { "id": "kpmg", "name": "KPMG", "category": "Audit & Financial Advisory", "verified": false, "source": "onlinemanipal.com hiring partners catalog 2024" },
+    { "id": "ibm", "name": "IBM", "category": "Cognitive Solutions & Cloud", "verified": false, "source": "onlinemanipal.com hiring partners catalog 2024" },
+    { "id": "cognizant", "name": "Cognizant", "category": "Digital Business Solutions", "verified": false, "source": "onlinemanipal.com hiring partners catalog 2024" },
+    { "id": "google", "name": "Google", "category": "Internet & Cloud Services", "verified": false, "source": "onlinemanipal.com corporate placement directory" },
+    { "id": "adobe", "name": "Adobe", "category": "Software & Creative Cloud", "verified": false, "source": "onlinemanipal.com corporate placement directory" },
+    { "id": "cisco", "name": "Cisco", "category": "Networking & Security", "verified": false, "source": "onlinemanipal.com corporate placement directory" },
+    { "id": "dell", "name": "Dell Technologies", "category": "Infrastructure & Compute", "verified": false, "source": "onlinemanipal.com corporate placement directory" },
+    { "id": "pwc", "name": "PwC", "category": "Tax & Management Consulting", "verified": false, "source": "onlinemanipal.com corporate placement directory" },
+    { "id": "tech-mahindra", "name": "Tech Mahindra", "category": "Digital Transformation", "verified": false, "source": "onlinemanipal.com corporate placement directory" }
+  ]
+}

@@ -1,0 +1,1213 @@
+{
+  "section": {
+    "id": "programs",
+    "eyebrow": "UGC-Entitled Online Degrees",
+    "title": "Explore In-Demand Programs",
+    "subtitle": "Browse online degree and certificate structures. Program facts marked 'Placeholder: to be confirmed' are pending final university validation."
+  },
+  "tabs": [
+    { "id": "masters", "label": "Master's Degrees", "slug": "masters" },
+    { "id": "bachelors", "label": "Bachelor's Degrees", "slug": "bachelors" },
+    { "id": "certifications", "label": "Certifications", "slug": "certifications" }
+  ],
+  "programs": [
+    {
+      "id": "mba-muj",
+      "slug": "online-mba-muj",
+      "name": "Online Master of Business Administration (MBA)",
+      "shortName": "Online MBA",
+      "level": "masters",
+      "degreeType": "Master's",
+      "university": "Placeholder: Partner University Name (MUJ — to be confirmed)",
+      "accreditationBadge": "Placeholder: Accreditation Badge",
+      "isMostPopular": true,
+      "tag": "Most Popular",
+      "rating": "Placeholder",
+      "reviewCount": "To be confirmed",
+      "duration": "Placeholder: to be confirmed",
+      "fee": "Placeholder: to be confirmed",
+      "perSemester": "Placeholder: per-semester fee to be confirmed",
+      "eligibility": "Placeholder: eligibility criteria to be confirmed",
+      "scholarship": "Placeholder: scholarship policy to be confirmed",
+      "tagline": "Placeholder: Postgraduate management program structure for aspiring business leaders (copy to be confirmed by university).",
+      "overview": [
+        "Placeholder overview paragraph 1: The Online Master of Business Administration (MBA) page follows a flexible semester-based structure designed for working professionals and graduates.",
+        "Placeholder overview paragraph 2: Core management modules are paired with elective specialisation tracks so learners can tailor coursework toward corporate finance, marketing, analytics, or operations.",
+        "Placeholder overview paragraph 3: Delivery format, credit distribution, and assessment schedules are subject to final academic senate confirmation before launch."
+      ],
+      "highlights": [
+        "Placeholder: Dual or super specialisation pathway (to be confirmed)",
+        "Placeholder: Live weekend & recorded lecture format (to be confirmed)",
+        "Placeholder: Online proctored examination framework (to be confirmed)",
+        "Placeholder: Career services & portfolio guidance (to be confirmed)"
+      ],
+      "keyFacts": {
+        "duration": {
+          "label": "Duration",
+          "value": "Placeholder: to be confirmed",
+          "verified": false,
+          "source": "University Academic Calendar (Pending)"
+        },
+        "fee": {
+          "label": "Program Fee",
+          "value": "Placeholder: to be confirmed",
+          "verified": false,
+          "source": "University Finance Office (Pending)"
+        },
+        "eligibility": {
+          "label": "Eligibility",
+          "value": "Placeholder: to be confirmed",
+          "verified": false,
+          "source": "University Admissions Ordinance (Pending)"
+        },
+        "mode": {
+          "label": "Learning Mode",
+          "value": "Placeholder: Online (Live & Recorded — to be confirmed)",
+          "verified": false,
+          "source": "UGC DEB Online Programme Framework (Pending)"
+        },
+        "intakes": {
+          "label": "Intakes",
+          "value": "Placeholder: cohort intake months to be confirmed",
+          "verified": false,
+          "source": "Admissions Office Schedule (Pending)"
+        }
+      },
+      "specialisations": [
+        {
+          "id": "mba-finance",
+          "title": "Placeholder: Finance Track",
+          "description": "Corporate valuation, capital markets, and risk analysis subjects pending syllabus confirmation.",
+          "verified": false,
+          "source": "MBA Board of Studies (Pending)"
+        },
+        {
+          "id": "mba-marketing",
+          "title": "Placeholder: Marketing Track",
+          "description": "Brand positioning, digital growth strategy, and consumer behavior subjects pending syllabus confirmation.",
+          "verified": false,
+          "source": "MBA Board of Studies (Pending)"
+        },
+        {
+          "id": "mba-hrm",
+          "title": "Placeholder: Human Resource Management",
+          "description": "Talent systems, organizational leadership, and people analytics subjects pending confirmation.",
+          "verified": false,
+          "source": "MBA Board of Studies (Pending)"
+        },
+        {
+          "id": "mba-analytics",
+          "title": "Placeholder: Analytics & Data Science",
+          "description": "Business intelligence, statistical decision-making, and data visualization subjects pending confirmation.",
+          "verified": false,
+          "source": "MBA Board of Studies (Pending)"
+        },
+        {
+          "id": "mba-operations",
+          "title": "Placeholder: Operations Management",
+          "description": "Supply chain coordination, quality systems, and process optimization subjects pending confirmation.",
+          "verified": false,
+          "source": "MBA Board of Studies (Pending)"
+        },
+        {
+          "id": "mba-it",
+          "title": "Placeholder: IT & FinTech",
+          "description": "Enterprise systems governance and financial technology foundations pending confirmation.",
+          "verified": false,
+          "source": "MBA Board of Studies (Pending)"
+        }
+      ],
+      "curriculum": [
+        {
+          "semester": "Semester 1",
+          "title": "Placeholder: Core Management Foundations",
+          "subjects": [
+            "Placeholder Subject 1.1: Management Process & Organizational Behavior (to be confirmed)",
+            "Placeholder Subject 1.2: Business Communication (to be confirmed)",
+            "Placeholder Subject 1.3: Statistics for Management (to be confirmed)",
+            "Placeholder Subject 1.4: Financial & Management Accounting (to be confirmed)",
+            "Placeholder Subject 1.5: Managerial Economics (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "MBA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 2",
+          "title": "Placeholder: Functional Business Core",
+          "subjects": [
+            "Placeholder Subject 2.1: Production & Operations Management (to be confirmed)",
+            "Placeholder Subject 2.2: Financial Management (to be confirmed)",
+            "Placeholder Subject 2.3: Marketing Management (to be confirmed)",
+            "Placeholder Subject 2.4: Management Information Systems (to be confirmed)",
+            "Placeholder Subject 2.5: Human Resource Management (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "MBA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 3",
+          "title": "Placeholder: Strategy & Elective Concentration I",
+          "subjects": [
+            "Placeholder Subject 3.1: Research Methodology (to be confirmed)",
+            "Placeholder Subject 3.2: Legal Aspects of Business (to be confirmed)",
+            "Placeholder Subject 3.3: Specialisation Elective Paper A (to be confirmed)",
+            "Placeholder Subject 3.4: Specialisation Elective Paper B (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "MBA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 4",
+          "title": "Placeholder: Strategic Capstone & Elective Concentration II",
+          "subjects": [
+            "Placeholder Subject 4.1: Strategic Management & Business Policy (to be confirmed)",
+            "Placeholder Subject 4.2: International Business Management (to be confirmed)",
+            "Placeholder Subject 4.3: Specialisation Elective Paper C (to be confirmed)",
+            "Placeholder Subject 4.4: Capstone Project / Dissertation (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "MBA Syllabus Draft (Pending)"
+        }
+      ],
+      "feeStructure": {
+        "total": {
+          "value": "Placeholder: total fee to be confirmed",
+          "verified": false,
+          "source": "University Fee Notification (Pending)"
+        },
+        "perSemester": {
+          "value": "Placeholder: per-semester fee to be confirmed",
+          "verified": false,
+          "source": "University Fee Notification (Pending)"
+        },
+        "emiNote": {
+          "value": "Placeholder: No-cost EMI financing plans and eligible scholarship waivers to be confirmed prior to intake launch.",
+          "verified": false,
+          "source": "Student Finance Partner Terms (Pending)"
+        },
+        "breakdown": [
+          {
+            "item": "Placeholder: Tuition Fee per Semester",
+            "amount": "Placeholder: to be confirmed",
+            "verified": false,
+            "source": "University Fee Notification (Pending)"
+          },
+          {
+            "item": "Placeholder: Registration & Evaluation Fee",
+            "amount": "Placeholder: to be confirmed",
+            "verified": false,
+            "source": "University Fee Notification (Pending)"
+          },
+          {
+            "item": "Placeholder: Total Program Fee",
+            "amount": "Placeholder: to be confirmed",
+            "verified": false,
+            "source": "University Fee Notification (Pending)"
+          }
+        ]
+      },
+      "admissionSteps": [
+        {
+          "step": 1,
+          "title": "Placeholder: Online Registration",
+          "description": "Submit basic contact details and create your applicant profile on the admissions portal (workflow to be confirmed).",
+          "verified": false,
+          "source": "Admissions Process Guide (Pending)"
+        },
+        {
+          "step": 2,
+          "title": "Placeholder: Academic Document Upload",
+          "description": "Upload mark sheets, degree certificates, and valid identification documents for eligibility review.",
+          "verified": false,
+          "source": "Admissions Process Guide (Pending)"
+        },
+        {
+          "step": 3,
+          "title": "Placeholder: Fee Payment & Verification",
+          "description": "Complete fee payment or financing approval while the university verifies credentials.",
+          "verified": false,
+          "source": "Admissions Process Guide (Pending)"
+        },
+        {
+          "step": 4,
+          "title": "Placeholder: LMS Onboarding",
+          "description": "Receive official student credentials and access orientation schedules on the digital learning platform.",
+          "verified": false,
+          "source": "Admissions Process Guide (Pending)"
+        }
+      ],
+      "careerOutcomes": [
+        { "role": "Placeholder: Business Manager", "sector": "Corporate Strategy & Operations", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Financial Analyst", "sector": "Banking & Capital Markets", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Marketing Strategist", "sector": "Brand & Digital Commerce", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Management Consultant", "sector": "Advisory & Enterprise Services", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: HR Business Partner", "sector": "People & Talent Operations", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Product Operations Lead", "sector": "Technology & SaaS", "verified": false, "source": "Career Outcomes Draft (Pending)" }
+      ],
+      "faqs": [
+        {
+          "question": "Placeholder FAQ: Is the Online MBA fee and duration confirmed?",
+          "answer": "Placeholder answer: Exact tuition slabs, examination fees, and semester durations are marked as 'Placeholder: to be confirmed' pending official sign-off from the university admissions office.",
+          "verified": false,
+          "source": "Program FAQ Draft (Pending)"
+        },
+        {
+          "question": "Placeholder FAQ: How are Online MBA classes and exams delivered?",
+          "answer": "Placeholder answer: Programs are designed around flexible recorded content, live interactive faculty sessions, and proctored online evaluations subject to academic calendar confirmation.",
+          "verified": false,
+          "source": "Program FAQ Draft (Pending)"
+        },
+        {
+          "question": "Placeholder FAQ: Can working professionals select dual specialisations?",
+          "answer": "Placeholder answer: Final rules regarding single vs. dual elective selection in later semesters will be confirmed by the university Board of Studies.",
+          "verified": false,
+          "source": "Program FAQ Draft (Pending)"
+        }
+      ],
+      "relatedSlugs": ["online-mba-mahe", "online-mca-muj", "online-bba-muj"],
+      "verified": false,
+      "source": "Online Manipal Program Template Placeholder (Pending University Confirmation)"
+    },
+    {
+      "id": "mba-mahe",
+      "slug": "online-mba-mahe",
+      "name": "Online MBA for Working Professionals (MAHE)",
+      "shortName": "Online MBA (MAHE)",
+      "level": "masters",
+      "degreeType": "Master's",
+      "university": "Placeholder: Partner University Name (MAHE — to be confirmed)",
+      "accreditationBadge": "Placeholder: Accreditation Badge",
+      "isMostPopular": false,
+      "tag": "Executive Focus",
+      "rating": "Placeholder",
+      "reviewCount": "To be confirmed",
+      "duration": "Placeholder: to be confirmed",
+      "fee": "Placeholder: to be confirmed",
+      "perSemester": "Placeholder: per-semester fee to be confirmed",
+      "eligibility": "Placeholder: eligibility & work experience criteria to be confirmed",
+      "scholarship": "Placeholder: scholarship policy to be confirmed",
+      "tagline": "Placeholder: Executive management degree tailored for experienced working professionals (details to be confirmed).",
+      "overview": [
+        "Placeholder overview paragraph 1: Designed to help working professionals build executive leadership capabilities while continuing full-time employment.",
+        "Placeholder overview paragraph 2: Curriculum structure emphasizes case-based problem solving, cross-functional strategy, and domain electives pending confirmation."
+      ],
+      "highlights": [
+        "Placeholder: Executive peer cohort networking (to be confirmed)",
+        "Placeholder: Industry capstone engagement (to be confirmed)",
+        "Placeholder: Online remote-proctored evaluations (to be confirmed)"
+      ],
+      "keyFacts": {
+        "duration": { "label": "Duration", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Catalog (Pending)" },
+        "fee": { "label": "Program Fee", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" },
+        "eligibility": { "label": "Eligibility", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Admissions (Pending)" },
+        "mode": { "label": "Learning Mode", "value": "Placeholder: Online (to be confirmed)", "verified": false, "source": "MAHE Academic Framework (Pending)" },
+        "intakes": { "label": "Intakes", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Calendar (Pending)" }
+      },
+      "specialisations": [
+        { "id": "mahe-bfsi", "title": "Placeholder: Banking & Financial Services", "description": "Placeholder curriculum details to be confirmed.", "verified": false, "source": "MAHE Board of Studies (Pending)" },
+        { "id": "mahe-healthcare", "title": "Placeholder: Healthcare Management", "description": "Placeholder curriculum details to be confirmed.", "verified": false, "source": "MAHE Board of Studies (Pending)" },
+        { "id": "mahe-fintech", "title": "Placeholder: FinTech & Digital Business", "description": "Placeholder curriculum details to be confirmed.", "verified": false, "source": "MAHE Board of Studies (Pending)" }
+      ],
+      "curriculum": [
+        {
+          "semester": "Semester 1",
+          "title": "Placeholder: Executive Core I",
+          "subjects": ["Placeholder Subject 1.1: Economics & Quantitative Methods (to be confirmed)", "Placeholder Subject 1.2: Executive Financial Accounting (to be confirmed)", "Placeholder Subject 1.3: Organizational Leadership (to be confirmed)"],
+          "verified": false,
+          "source": "MAHE MBA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 2",
+          "title": "Placeholder: Executive Core II",
+          "subjects": ["Placeholder Subject 2.1: Corporate Finance (to be confirmed)", "Placeholder Subject 2.2: Strategic Marketing (to be confirmed)", "Placeholder Subject 2.3: Operations Strategy (to be confirmed)"],
+          "verified": false,
+          "source": "MAHE MBA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 3",
+          "title": "Placeholder: Concentration Electives",
+          "subjects": ["Placeholder Subject 3.1: Domain Elective I (to be confirmed)", "Placeholder Subject 3.2: Domain Elective II (to be confirmed)"],
+          "verified": false,
+          "source": "MAHE MBA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 4",
+          "title": "Placeholder: Capstone & Strategy",
+          "subjects": ["Placeholder Subject 4.1: Global Strategy (to be confirmed)", "Placeholder Subject 4.2: Executive Capstone Project (to be confirmed)"],
+          "verified": false,
+          "source": "MAHE MBA Syllabus Draft (Pending)"
+        }
+      ],
+      "feeStructure": {
+        "total": { "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" },
+        "perSemester": { "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" },
+        "emiNote": { "value": "Placeholder: EMI & corporate sponsorship options to be confirmed.", "verified": false, "source": "MAHE Finance (Pending)" },
+        "breakdown": [
+          { "item": "Placeholder: Tuition Fee per Semester", "amount": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" },
+          { "item": "Placeholder: Total Program Fee", "amount": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" }
+        ]
+      },
+      "admissionSteps": [
+        { "step": 1, "title": "Placeholder: Submit Application", "description": "Register online with professional & academic background.", "verified": false, "source": "MAHE Admissions (Pending)" },
+        { "step": 2, "title": "Placeholder: Document Verification", "description": "Submit degree records & work experience documentation.", "verified": false, "source": "MAHE Admissions (Pending)" },
+        { "step": 3, "title": "Placeholder: Fee Settlement & Enrollment", "description": "Confirm seat and access student LMS credentials.", "verified": false, "source": "MAHE Admissions (Pending)" }
+      ],
+      "careerOutcomes": [
+        { "role": "Placeholder: Senior Program Manager", "sector": "Enterprise & Consulting", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Vice President / Operations", "sector": "Banking & Healthcare", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Practice Director", "sector": "IT & Digital Transformation", "verified": false, "source": "Career Outcomes Draft (Pending)" }
+      ],
+      "faqs": [
+        { "question": "Placeholder FAQ: Is work experience mandatory for MAHE Online MBA?", "answer": "Placeholder answer: Final work experience requirements and relaxation clauses are pending university confirmation.", "verified": false, "source": "MAHE FAQ Draft (Pending)" },
+        { "question": "Placeholder FAQ: What is the fee structure?", "answer": "Placeholder answer: All tuition figures are pending official confirmation before admissions open.", "verified": false, "source": "MAHE FAQ Draft (Pending)" }
+      ],
+      "relatedSlugs": ["online-mba-muj", "online-msc-data-science-mahe", "online-mca-muj"],
+      "verified": false,
+      "source": "Online Manipal Program Template Placeholder (Pending University Confirmation)"
+    },
+    {
+      "id": "mca-muj",
+      "slug": "online-mca-muj",
+      "name": "Online Master of Computer Applications (MCA)",
+      "shortName": "Online MCA",
+      "level": "masters",
+      "degreeType": "Master's",
+      "university": "Placeholder: Partner University Name (MUJ — to be confirmed)",
+      "accreditationBadge": "Placeholder: Accreditation Badge",
+      "isMostPopular": true,
+      "tag": "Most Popular Tech",
+      "rating": "Placeholder",
+      "reviewCount": "To be confirmed",
+      "duration": "Placeholder: to be confirmed",
+      "fee": "Placeholder: to be confirmed",
+      "perSemester": "Placeholder: per-semester fee to be confirmed",
+      "eligibility": "Placeholder: eligibility criteria & bridge course policy to be confirmed",
+      "scholarship": "Placeholder: scholarship policy to be confirmed",
+      "tagline": "Placeholder: Postgraduate computer applications degree covering software engineering, AI, and cloud systems (to be confirmed).",
+      "overview": [
+        "Placeholder overview paragraph 1: The Online Master of Computer Applications (MCA) introduces postgraduate computer science architecture, algorithms, and applied development pipelines.",
+        "Placeholder overview paragraph 2: Learners explore cloud-native systems, cybersecurity, and machine learning tracks with hands-on virtual lab exercises.",
+        "Placeholder overview paragraph 3: Final bridge course rules for non-IT graduates and semester credits await university board validation."
+      ],
+      "highlights": [
+        "Placeholder: Practical cloud & coding labs (to be confirmed)",
+        "Placeholder: Modern software engineering & AI electives (to be confirmed)",
+        "Placeholder: Industry capstone & portfolio assessment (to be confirmed)",
+        "Placeholder: Placement preparation assistance (to be confirmed)"
+      ],
+      "keyFacts": {
+        "duration": { "label": "Duration", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Academic Calendar (Pending)" },
+        "fee": { "label": "Program Fee", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Finance Office (Pending)" },
+        "eligibility": { "label": "Eligibility", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Admissions Ordinance (Pending)" },
+        "mode": { "label": "Learning Mode", "value": "Placeholder: Online with Virtual Labs (to be confirmed)", "verified": false, "source": "UGC DEB Online Programme Framework (Pending)" },
+        "intakes": { "label": "Intakes", "value": "Placeholder: intake dates to be confirmed", "verified": false, "source": "Admissions Office Schedule (Pending)" }
+      },
+      "specialisations": [
+        { "id": "mca-ai-ml", "title": "Placeholder: Artificial Intelligence & ML", "description": "Neural networks, deep learning, and applied NLP curriculum pending confirmation.", "verified": false, "source": "MCA Board of Studies (Pending)" },
+        { "id": "mca-cloud", "title": "Placeholder: Cloud Computing", "description": "Distributed architecture, container orchestration, and DevOps pipelines pending confirmation.", "verified": false, "source": "MCA Board of Studies (Pending)" },
+        { "id": "mca-cyber", "title": "Placeholder: Cybersecurity", "description": "Network defense, cryptography, and application security testing pending confirmation.", "verified": false, "source": "MCA Board of Studies (Pending)" },
+        { "id": "mca-fullstack", "title": "Placeholder: Full-Stack Web Engineering", "description": "Modern frontend frameworks, APIs, and scalable database systems pending confirmation.", "verified": false, "source": "MCA Board of Studies (Pending)" }
+      ],
+      "curriculum": [
+        {
+          "semester": "Semester 1",
+          "title": "Placeholder: Computing & Programming Core",
+          "subjects": [
+            "Placeholder Subject 1.1: Computational Mathematics & Logic (to be confirmed)",
+            "Placeholder Subject 1.2: Advanced Data Structures & Algorithms (to be confirmed)",
+            "Placeholder Subject 1.3: Operating Systems Architecture (to be confirmed)",
+            "Placeholder Subject 1.4: Database Management Systems (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "MCA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 2",
+          "title": "Placeholder: Systems & Web Architecture",
+          "subjects": [
+            "Placeholder Subject 2.1: Computer Networks & Protocols (to be confirmed)",
+            "Placeholder Subject 2.2: Object-Oriented Software Engineering (to be confirmed)",
+            "Placeholder Subject 2.3: Web Technologies & Frameworks (to be confirmed)",
+            "Placeholder Subject 2.4: Practical Programming Lab (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "MCA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 3",
+          "title": "Placeholder: Cloud, AI & Security Electives",
+          "subjects": [
+            "Placeholder Subject 3.1: Distributed Computing & Cloud Systems (to be confirmed)",
+            "Placeholder Subject 3.2: Machine Learning Foundations (to be confirmed)",
+            "Placeholder Subject 3.3: Specialisation Elective I (to be confirmed)",
+            "Placeholder Subject 3.4: Mini Project Workshop (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "MCA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 4",
+          "title": "Placeholder: Advanced Track & Capstone Project",
+          "subjects": [
+            "Placeholder Subject 4.1: Enterprise Architecture & DevOps (to be confirmed)",
+            "Placeholder Subject 4.2: Specialisation Elective II (to be confirmed)",
+            "Placeholder Subject 4.3: Major Industry Capstone Project (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "MCA Syllabus Draft (Pending)"
+        }
+      ],
+      "feeStructure": {
+        "total": { "value": "Placeholder: total fee to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" },
+        "perSemester": { "value": "Placeholder: per-semester fee to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" },
+        "emiNote": { "value": "Placeholder: Semester-wise financing and scholarship tiers pending official confirmation.", "verified": false, "source": "Student Finance Partner Terms (Pending)" },
+        "breakdown": [
+          { "item": "Placeholder: Tuition Fee per Semester", "amount": "Placeholder: to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" },
+          { "item": "Placeholder: Cloud Lab & Exam Fee", "amount": "Placeholder: to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" },
+          { "item": "Placeholder: Total Program Fee", "amount": "Placeholder: to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" }
+        ]
+      },
+      "admissionSteps": [
+        { "step": 1, "title": "Placeholder: Application Registration", "description": "Fill basic academic & personal profile details online.", "verified": false, "source": "Admissions Process Guide (Pending)" },
+        { "step": 2, "title": "Placeholder: Eligibility Check", "description": "Submit graduation mark sheets (Mathematics / Bridge evaluation to be confirmed).", "verified": false, "source": "Admissions Process Guide (Pending)" },
+        { "step": 3, "title": "Placeholder: Tuition Deposit", "description": "Pay initial semester fee upon verification approval.", "verified": false, "source": "Admissions Process Guide (Pending)" },
+        { "step": 4, "title": "Placeholder: Lab & LMS Activation", "description": "Receive digital portal login and virtual cloud lab credentials.", "verified": false, "source": "Admissions Process Guide (Pending)" }
+      ],
+      "careerOutcomes": [
+        { "role": "Placeholder: Software Development Engineer", "sector": "Product & IT Services", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Cloud Solutions Engineer", "sector": "Cloud Infrastructure", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Machine Learning Specialist", "sector": "Applied AI", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Security Analyst", "sector": "Enterprise Cybersecurity", "verified": false, "source": "Career Outcomes Draft (Pending)" }
+      ],
+      "faqs": [
+        {
+          "question": "Placeholder FAQ: Can non-CS graduates apply for Online MCA?",
+          "answer": "Placeholder answer: Eligibility for non-computer science graduates and bridge course requirements are pending university ordinance confirmation.",
+          "verified": false,
+          "source": "MCA FAQ Draft (Pending)"
+        },
+        {
+          "question": "Placeholder FAQ: Are practical labs conducted online?",
+          "answer": "Placeholder answer: Cloud-hosted coding sandboxes are planned for all practical modules; exact tools will be confirmed prior to batch start.",
+          "verified": false,
+          "source": "MCA FAQ Draft (Pending)"
+        }
+      ],
+      "relatedSlugs": ["online-bca-muj", "online-msc-data-science-mahe", "online-mba-muj"],
+      "verified": false,
+      "source": "Online Manipal Program Template Placeholder (Pending University Confirmation)"
+    },
+    {
+      "id": "msc-ds-mahe",
+      "slug": "online-msc-data-science-mahe",
+      "name": "Online M.Sc. in Data Science",
+      "shortName": "Online M.Sc. DS",
+      "level": "masters",
+      "degreeType": "Master's",
+      "university": "Placeholder: Partner University Name (MAHE — to be confirmed)",
+      "accreditationBadge": "Placeholder: Accreditation Badge",
+      "isMostPopular": false,
+      "tag": "Quantitative Analytics",
+      "rating": "Placeholder",
+      "reviewCount": "To be confirmed",
+      "duration": "Placeholder: to be confirmed",
+      "fee": "Placeholder: to be confirmed",
+      "perSemester": "Placeholder: per-semester fee to be confirmed",
+      "eligibility": "Placeholder: quantitative degree eligibility to be confirmed",
+      "scholarship": "Placeholder: scholarship policy to be confirmed",
+      "tagline": "Placeholder: Rigorous postgraduate program in statistical modeling, machine learning, and big data engineering.",
+      "overview": [
+        "Placeholder overview paragraph 1: Covers statistical inference, predictive modeling, and scalable analytics systems.",
+        "Placeholder overview paragraph 2: Curriculum credits and prerequisite mathematics guidelines await final confirmation."
+      ],
+      "highlights": [
+        "Placeholder: Applied statistics & ML projects (to be confirmed)",
+        "Placeholder: Python, R & Big Data tooling (to be confirmed)"
+      ],
+      "keyFacts": {
+        "duration": { "label": "Duration", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Catalog (Pending)" },
+        "fee": { "label": "Program Fee", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" },
+        "eligibility": { "label": "Eligibility", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Admissions (Pending)" },
+        "mode": { "label": "Learning Mode", "value": "Placeholder: Online (to be confirmed)", "verified": false, "source": "MAHE Academic Framework (Pending)" },
+        "intakes": { "label": "Intakes", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Calendar (Pending)" }
+      },
+      "specialisations": [
+        { "id": "ds-ml", "title": "Placeholder: Applied Machine Learning", "description": "Curriculum outline pending confirmation.", "verified": false, "source": "MAHE Board of Studies (Pending)" },
+        { "id": "ds-bigdata", "title": "Placeholder: Big Data Engineering", "description": "Curriculum outline pending confirmation.", "verified": false, "source": "MAHE Board of Studies (Pending)" }
+      ],
+      "curriculum": [
+        { "semester": "Semester 1", "title": "Placeholder: Probability & Python Core", "subjects": ["Placeholder Subject 1.1: Statistical Inference (to be confirmed)", "Placeholder Subject 1.2: Programming for Data Science (to be confirmed)"], "verified": false, "source": "Syllabus Draft (Pending)" },
+        { "semester": "Semester 2", "title": "Placeholder: Machine Learning & Databases", "subjects": ["Placeholder Subject 2.1: Supervised Learning (to be confirmed)", "Placeholder Subject 2.2: NoSQL & Data Warehousing (to be confirmed)"], "verified": false, "source": "Syllabus Draft (Pending)" }
+      ],
+      "feeStructure": {
+        "total": { "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" },
+        "perSemester": { "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" },
+        "emiNote": { "value": "Placeholder: EMI options pending confirmation.", "verified": false, "source": "MAHE Finance (Pending)" },
+        "breakdown": [{ "item": "Placeholder: Tuition Fee per Semester", "amount": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" }]
+      },
+      "admissionSteps": [
+        { "step": 1, "title": "Placeholder: Online Profile", "description": "Submit academic background online.", "verified": false, "source": "MAHE Admissions (Pending)" },
+        { "step": 2, "title": "Placeholder: Verification & Enrollment", "description": "Complete credential check & fee settlement.", "verified": false, "source": "MAHE Admissions (Pending)" }
+      ],
+      "careerOutcomes": [
+        { "role": "Placeholder: Data Scientist", "sector": "Analytics & AI", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Quantitative Analyst", "sector": "FinTech & Research", "verified": false, "source": "Career Outcomes Draft (Pending)" }
+      ],
+      "faqs": [
+        { "question": "Placeholder FAQ: What programming prerequisites are needed?", "answer": "Placeholder answer: Prerequisites are pending departmental confirmation.", "verified": false, "source": "FAQ Draft (Pending)" }
+      ],
+      "relatedSlugs": ["online-mca-muj", "pgcp-data-science-mahe", "online-mba-mahe"],
+      "verified": false,
+      "source": "Online Manipal Program Template Placeholder (Pending University Confirmation)"
+    },
+    {
+      "id": "mcom-muj",
+      "slug": "online-mcom-muj",
+      "name": "Online Master of Commerce (M.Com)",
+      "shortName": "Online M.Com",
+      "level": "masters",
+      "degreeType": "Master's",
+      "university": "Placeholder: Partner University Name (MUJ — to be confirmed)",
+      "accreditationBadge": "Placeholder: Accreditation Badge",
+      "isMostPopular": false,
+      "tag": "Finance & Accounting",
+      "rating": "Placeholder",
+      "reviewCount": "To be confirmed",
+      "duration": "Placeholder: to be confirmed",
+      "fee": "Placeholder: to be confirmed",
+      "perSemester": "Placeholder: per-semester fee to be confirmed",
+      "eligibility": "Placeholder: commerce bachelor's degree requirements to be confirmed",
+      "scholarship": "Placeholder: scholarship policy to be confirmed",
+      "tagline": "Placeholder: Postgraduate specialization in corporate accounting, taxation, and international finance (to be confirmed).",
+      "overview": [
+        "Placeholder overview paragraph 1: Focused on modern financial reporting standards, taxation frameworks, and strategic auditing.",
+        "Placeholder overview paragraph 2: Credit structure and evaluation format await university senate validation."
+      ],
+      "highlights": ["Placeholder: IFRS & Taxation focus (to be confirmed)", "Placeholder: Flexible online evaluations (to be confirmed)"],
+      "keyFacts": {
+        "duration": { "label": "Duration", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Calendar (Pending)" },
+        "fee": { "label": "Program Fee", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Finance (Pending)" },
+        "eligibility": { "label": "Eligibility", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Admissions (Pending)" },
+        "mode": { "label": "Learning Mode", "value": "Placeholder: Online (to be confirmed)", "verified": false, "source": "UGC DEB Framework (Pending)" },
+        "intakes": { "label": "Intakes", "value": "Placeholder: to be confirmed", "verified": false, "source": "Admissions Calendar (Pending)" }
+      },
+      "specialisations": [
+        { "id": "mcom-fin", "title": "Placeholder: Corporate Accounting & Tax", "description": "Pending syllabus confirmation.", "verified": false, "source": "Board of Studies (Pending)" }
+      ],
+      "curriculum": [
+        { "semester": "Semester 1", "title": "Placeholder: Advanced Accounting", "subjects": ["Placeholder Subject 1.1: Corporate Financial Reporting (to be confirmed)", "Placeholder Subject 1.2: Managerial Economics (to be confirmed)"], "verified": false, "source": "Syllabus Draft (Pending)" },
+        { "semester": "Semester 2", "title": "Placeholder: Taxation & Audit", "subjects": ["Placeholder Subject 2.1: Direct & Indirect Tax Laws (to be confirmed)", "Placeholder Subject 2.2: Security Analysis (to be confirmed)"], "verified": false, "source": "Syllabus Draft (Pending)" }
+      ],
+      "feeStructure": {
+        "total": { "value": "Placeholder: to be confirmed", "verified": false, "source": "University Finance (Pending)" },
+        "perSemester": { "value": "Placeholder: to be confirmed", "verified": false, "source": "University Finance (Pending)" },
+        "emiNote": { "value": "Placeholder: Financing options pending confirmation.", "verified": false, "source": "University Finance (Pending)" },
+        "breakdown": [{ "item": "Placeholder: Tuition Fee per Semester", "amount": "Placeholder: to be confirmed", "verified": false, "source": "University Finance (Pending)" }]
+      },
+      "admissionSteps": [
+        { "step": 1, "title": "Placeholder: Register Online", "description": "Submit application details.", "verified": false, "source": "Admissions Guide (Pending)" },
+        { "step": 2, "title": "Placeholder: Document Check & Admission", "description": "Complete document review and payment.", "verified": false, "source": "Admissions Guide (Pending)" }
+      ],
+      "careerOutcomes": [
+        { "role": "Placeholder: Tax Consultant", "sector": "Accounting & Advisory", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Audit Manager", "sector": "Corporate Finance", "verified": false, "source": "Career Outcomes Draft (Pending)" }
+      ],
+      "faqs": [
+        { "question": "Placeholder FAQ: Who is eligible for M.Com?", "answer": "Placeholder answer: Final graduate eligibility rules await university confirmation.", "verified": false, "source": "FAQ Draft (Pending)" }
+      ],
+      "relatedSlugs": ["online-bcom-muj", "online-mba-muj", "pgcp-fintech-muj"],
+      "verified": false,
+      "source": "Online Manipal Program Template Placeholder (Pending University Confirmation)"
+    },
+    {
+      "id": "ma-jmc-muj",
+      "slug": "online-ma-jmc-muj",
+      "name": "Online MA in Journalism & Mass Communication",
+      "shortName": "Online MA (JMC)",
+      "level": "masters",
+      "degreeType": "Master's",
+      "university": "Placeholder: Partner University Name (MUJ — to be confirmed)",
+      "accreditationBadge": "Placeholder: Accreditation Badge",
+      "isMostPopular": false,
+      "tag": "Media & PR",
+      "rating": "Placeholder",
+      "reviewCount": "To be confirmed",
+      "duration": "Placeholder: to be confirmed",
+      "fee": "Placeholder: to be confirmed",
+      "perSemester": "Placeholder: per-semester fee to be confirmed",
+      "eligibility": "Placeholder: graduate eligibility criteria to be confirmed",
+      "scholarship": "Placeholder: scholarship policy to be confirmed",
+      "tagline": "Placeholder: Postgraduate communications degree covering digital media, PR strategy, and broadcast production (to be confirmed).",
+      "overview": [
+        "Placeholder overview paragraph 1: Equips learners with storytelling, investigative journalism, and public relations strategy frameworks.",
+        "Placeholder overview paragraph 2: Practical assignment milestones and assessment guidelines pending official confirmation."
+      ],
+      "highlights": ["Placeholder: Digital journalism portfolio (to be confirmed)", "Placeholder: PR & corporate communications focus (to be confirmed)"],
+      "keyFacts": {
+        "duration": { "label": "Duration", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Calendar (Pending)" },
+        "fee": { "label": "Program Fee", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Finance (Pending)" },
+        "eligibility": { "label": "Eligibility", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Admissions (Pending)" },
+        "mode": { "label": "Learning Mode", "value": "Placeholder: Online (to be confirmed)", "verified": false, "source": "UGC DEB Framework (Pending)" },
+        "intakes": { "label": "Intakes", "value": "Placeholder: to be confirmed", "verified": false, "source": "Admissions Calendar (Pending)" }
+      },
+      "specialisations": [
+        { "id": "jmc-digital", "title": "Placeholder: Digital Media & PR", "description": "Syllabus details pending confirmation.", "verified": false, "source": "Board of Studies (Pending)" }
+      ],
+      "curriculum": [
+        { "semester": "Semester 1", "title": "Placeholder: Communication Foundations", "subjects": ["Placeholder Subject 1.1: Media Theories & Laws (to be confirmed)", "Placeholder Subject 1.2: News Writing & Editing (to be confirmed)"], "verified": false, "source": "Syllabus Draft (Pending)" },
+        { "semester": "Semester 2", "title": "Placeholder: Digital & Broadcast Media", "subjects": ["Placeholder Subject 2.1: Corporate PR Strategy (to be confirmed)", "Placeholder Subject 2.2: Digital Content Production (to be confirmed)"], "verified": false, "source": "Syllabus Draft (Pending)" }
+      ],
+      "feeStructure": {
+        "total": { "value": "Placeholder: to be confirmed", "verified": false, "source": "University Finance (Pending)" },
+        "perSemester": { "value": "Placeholder: to be confirmed", "verified": false, "source": "University Finance (Pending)" },
+        "emiNote": { "value": "Placeholder: Financing options pending confirmation.", "verified": false, "source": "University Finance (Pending)" },
+        "breakdown": [{ "item": "Placeholder: Tuition Fee per Semester", "amount": "Placeholder: to be confirmed", "verified": false, "source": "University Finance (Pending)" }]
+      },
+      "admissionSteps": [
+        { "step": 1, "title": "Placeholder: Application Form", "description": "Register online with graduation credentials.", "verified": false, "source": "Admissions Guide (Pending)" },
+        { "step": 2, "title": "Placeholder: Verification & Fee", "description": "Complete approval and access LMS.", "verified": false, "source": "Admissions Guide (Pending)" }
+      ],
+      "careerOutcomes": [
+        { "role": "Placeholder: Digital Media Strategist", "sector": "Media & Publishing", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: PR Communications Lead", "sector": "Corporate Affairs", "verified": false, "source": "Career Outcomes Draft (Pending)" }
+      ],
+      "faqs": [
+        { "question": "Placeholder FAQ: Do learners need prior journalism experience?", "answer": "Placeholder answer: Program prerequisites are pending academic confirmation.", "verified": false, "source": "FAQ Draft (Pending)" }
+      ],
+      "relatedSlugs": ["online-mba-muj", "online-bba-muj", "online-mcom-muj"],
+      "verified": false,
+      "source": "Online Manipal Program Template Placeholder (Pending University Confirmation)"
+    },
+    {
+      "id": "bba-muj",
+      "slug": "online-bba-muj",
+      "name": "Online Bachelor of Business Administration (BBA)",
+      "shortName": "Online BBA",
+      "level": "bachelors",
+      "degreeType": "Bachelor's",
+      "university": "Placeholder: Partner University Name (MUJ — to be confirmed)",
+      "accreditationBadge": "Placeholder: Accreditation Badge",
+      "isMostPopular": true,
+      "tag": "Most Popular UG",
+      "rating": "Placeholder",
+      "reviewCount": "To be confirmed",
+      "duration": "Placeholder: to be confirmed",
+      "fee": "Placeholder: to be confirmed",
+      "perSemester": "Placeholder: per-semester fee to be confirmed",
+      "eligibility": "Placeholder: 10+2 eligibility rules to be confirmed",
+      "scholarship": "Placeholder: scholarship policy to be confirmed",
+      "tagline": "Placeholder: Undergraduate management degree building foundational business, finance, and leadership competencies (to be confirmed).",
+      "overview": [
+        "Placeholder overview paragraph 1: The Online Bachelor of Business Administration (BBA) builds foundational business acumen for 10+2 graduates, entrepreneurs, and early-career professionals.",
+        "Placeholder overview paragraph 2: Structured across progressive semesters covering economics, organizational behavior, digital marketing, and financial accounting.",
+        "Placeholder overview paragraph 3: Total semester count, elective combinations, and project submission rules await final university sign-off."
+      ],
+      "highlights": [
+        "Placeholder: 100% online flexible degree structure (to be confirmed)",
+        "Placeholder: Foundational specialization tracks (to be confirmed)",
+        "Placeholder: Digital business simulations & casework (to be confirmed)",
+        "Placeholder: Seamless progression to postgraduate MBA (to be confirmed)"
+      ],
+      "keyFacts": {
+        "duration": { "label": "Duration", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Academic Calendar (Pending)" },
+        "fee": { "label": "Program Fee", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Finance Office (Pending)" },
+        "eligibility": { "label": "Eligibility", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Admissions Ordinance (Pending)" },
+        "mode": { "label": "Learning Mode", "value": "Placeholder: Online (to be confirmed)", "verified": false, "source": "UGC DEB Online Programme Framework (Pending)" },
+        "intakes": { "label": "Intakes", "value": "Placeholder: cohort intake months to be confirmed", "verified": false, "source": "Admissions Office Schedule (Pending)" }
+      },
+      "specialisations": [
+        { "id": "bba-hrm", "title": "Placeholder: Human Resource Management", "description": "People operations and organizational studies pending confirmation.", "verified": false, "source": "BBA Board of Studies (Pending)" },
+        { "id": "bba-marketing", "title": "Placeholder: Retail & Digital Marketing", "description": "Consumer markets and digital campaign management pending confirmation.", "verified": false, "source": "BBA Board of Studies (Pending)" },
+        { "id": "bba-finance", "title": "Placeholder: Finance & Accounting", "description": "Business finance and corporate taxation principles pending confirmation.", "verified": false, "source": "BBA Board of Studies (Pending)" },
+        { "id": "bba-entrepreneurship", "title": "Placeholder: Entrepreneurship & Family Business", "description": "Venture building and SME scaling concepts pending confirmation.", "verified": false, "source": "BBA Board of Studies (Pending)" }
+      ],
+      "curriculum": [
+        {
+          "semester": "Semester 1",
+          "title": "Placeholder: Principles of Business & Economics",
+          "subjects": [
+            "Placeholder Subject 1.1: Business Organization & Management (to be confirmed)",
+            "Placeholder Subject 1.2: Microeconomics & Business Environment (to be confirmed)",
+            "Placeholder Subject 1.3: Basic Financial Accounting (to be confirmed)",
+            "Placeholder Subject 1.4: Business Communication Skills (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "BBA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 2",
+          "title": "Placeholder: Quantitative & Functional Core",
+          "subjects": [
+            "Placeholder Subject 2.1: Macroeconomics & Policy (to be confirmed)",
+            "Placeholder Subject 2.2: Business Statistics (to be confirmed)",
+            "Placeholder Subject 2.3: Principles of Marketing (to be confirmed)",
+            "Placeholder Subject 2.4: Organizational Behavior (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "BBA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 3",
+          "title": "Placeholder: Corporate Finance & HR",
+          "subjects": [
+            "Placeholder Subject 3.1: Corporate Finance & Cost Accounting (to be confirmed)",
+            "Placeholder Subject 3.2: Human Resource Systems (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "BBA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 4",
+          "title": "Placeholder: Operations & Business Law",
+          "subjects": [
+            "Placeholder Subject 4.1: Mercantile & Company Law (to be confirmed)",
+            "Placeholder Subject 4.2: Production & Supply Chain (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "BBA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 5",
+          "title": "Placeholder: Digital Commerce & Entrepreneurship",
+          "subjects": [
+            "Placeholder Subject 5.1: E-Commerce & Digital Marketing (to be confirmed)",
+            "Placeholder Subject 5.2: Entrepreneurship Development (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "BBA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 6",
+          "title": "Placeholder: Strategy & Capstone",
+          "subjects": [
+            "Placeholder Subject 6.1: Strategic Business Policy (to be confirmed)",
+            "Placeholder Subject 6.2: Undergraduate Capstone Project (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "BBA Syllabus Draft (Pending)"
+        }
+      ],
+      "feeStructure": {
+        "total": { "value": "Placeholder: total fee to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" },
+        "perSemester": { "value": "Placeholder: per-semester fee to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" },
+        "emiNote": { "value": "Placeholder: Zero-cost monthly EMI plans and merit fee concessions pending official schedule.", "verified": false, "source": "Student Finance Partner Terms (Pending)" },
+        "breakdown": [
+          { "item": "Placeholder: Semester Tuition Fee", "amount": "Placeholder: to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" },
+          { "item": "Placeholder: Annual Assessment Fee", "amount": "Placeholder: to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" },
+          { "item": "Placeholder: Total Program Fee", "amount": "Placeholder: to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" }
+        ]
+      },
+      "admissionSteps": [
+        { "step": 1, "title": "Placeholder: Submit Online Form", "description": "Provide basic contact and 10+2 school details.", "verified": false, "source": "Admissions Process Guide (Pending)" },
+        { "step": 2, "title": "Placeholder: Mark Sheet Verification", "description": "Upload 10th & 12th grade certificates and photo ID.", "verified": false, "source": "Admissions Process Guide (Pending)" },
+        { "step": 3, "title": "Placeholder: Enrollment Confirmation", "description": "Complete fee payment and receive student LMS portal access.", "verified": false, "source": "Admissions Process Guide (Pending)" }
+      ],
+      "careerOutcomes": [
+        { "role": "Placeholder: Business Development Executive", "sector": "Sales & Partnerships", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Junior Financial Associate", "sector": "Banking & Operations", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Digital Marketing Coordinator", "sector": "Media & Retail", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Management Trainee", "sector": "Corporate Operations", "verified": false, "source": "Career Outcomes Draft (Pending)" }
+      ],
+      "faqs": [
+        {
+          "question": "Placeholder FAQ: What 10+2 streams can apply for Online BBA?",
+          "answer": "Placeholder answer: Recognized 10+2 boards from Arts, Commerce, or Science streams are typically eligible; minimum aggregate mark rules are pending official confirmation.",
+          "verified": false,
+          "source": "BBA FAQ Draft (Pending)"
+        },
+        {
+          "question": "Placeholder FAQ: What is the semester fee?",
+          "answer": "Placeholder answer: Semester fees are currently 'Placeholder: to be confirmed' pending academic council approval.",
+          "verified": false,
+          "source": "BBA FAQ Draft (Pending)"
+        }
+      ],
+      "relatedSlugs": ["online-bca-muj", "online-bcom-muj", "online-mba-muj"],
+      "verified": false,
+      "source": "Online Manipal Program Template Placeholder (Pending University Confirmation)"
+    },
+    {
+      "id": "bca-muj",
+      "slug": "online-bca-muj",
+      "name": "Online Bachelor of Computer Applications (BCA)",
+      "shortName": "Online BCA",
+      "level": "bachelors",
+      "degreeType": "Bachelor's",
+      "university": "Placeholder: Partner University Name (MUJ — to be confirmed)",
+      "accreditationBadge": "Placeholder: Accreditation Badge",
+      "isMostPopular": true,
+      "tag": "Tech Foundation",
+      "rating": "Placeholder",
+      "reviewCount": "To be confirmed",
+      "duration": "Placeholder: to be confirmed",
+      "fee": "Placeholder: to be confirmed",
+      "perSemester": "Placeholder: per-semester fee to be confirmed",
+      "eligibility": "Placeholder: 10+2 eligibility rules to be confirmed",
+      "scholarship": "Placeholder: scholarship policy to be confirmed",
+      "tagline": "Placeholder: Undergraduate computer applications degree covering modern programming, databases, and cloud web systems (to be confirmed).",
+      "overview": [
+        "Placeholder overview paragraph 1: Designed to establish strong software development fundamentals across programming languages, database management, and computer networks.",
+        "Placeholder overview paragraph 2: Incorporates guided practical assignments and capstone project milestones so learners build an industry-ready coding portfolio.",
+        "Placeholder overview paragraph 3: Final syllabus breakdown, lab tools, and examination schemes await official university confirmation."
+      ],
+      "highlights": [
+        "Placeholder: Hands-on programming fundamentals (to be confirmed)",
+        "Placeholder: Cloud & web engineering modules (to be confirmed)",
+        "Placeholder: Career foundation & portfolio prep (to be confirmed)",
+        "Placeholder: Academic pathway toward Online MCA (to be confirmed)"
+      ],
+      "keyFacts": {
+        "duration": { "label": "Duration", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Academic Calendar (Pending)" },
+        "fee": { "label": "Program Fee", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Finance Office (Pending)" },
+        "eligibility": { "label": "Eligibility", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Admissions Ordinance (Pending)" },
+        "mode": { "label": "Learning Mode", "value": "Placeholder: Online with Cloud Labs (to be confirmed)", "verified": false, "source": "UGC DEB Online Programme Framework (Pending)" },
+        "intakes": { "label": "Intakes", "value": "Placeholder: cohort intake months to be confirmed", "verified": false, "source": "Admissions Office Schedule (Pending)" }
+      },
+      "specialisations": [
+        { "id": "bca-cloud", "title": "Placeholder: Cloud & Security Track", "description": "Foundational cloud platforms and cyber defense principles pending confirmation.", "verified": false, "source": "BCA Board of Studies (Pending)" },
+        { "id": "bca-data", "title": "Placeholder: Data Analytics Track", "description": "SQL, Python analytics, and reporting foundations pending confirmation.", "verified": false, "source": "BCA Board of Studies (Pending)" },
+        { "id": "bca-web", "title": "Placeholder: Software & Web Engineering", "description": "Frontend/backend architectures and software testing pending confirmation.", "verified": false, "source": "BCA Board of Studies (Pending)" }
+      ],
+      "curriculum": [
+        {
+          "semester": "Semester 1",
+          "title": "Placeholder: Programming & Logic Foundations",
+          "subjects": [
+            "Placeholder Subject 1.1: Fundamentals of IT & Programming (to be confirmed)",
+            "Placeholder Subject 1.2: C Programming & Problem Solving (to be confirmed)",
+            "Placeholder Subject 1.3: Discrete Mathematics (to be confirmed)",
+            "Placeholder Subject 1.4: Technical Communication (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "BCA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 2",
+          "title": "Placeholder: Data Structures & Architecture",
+          "subjects": [
+            "Placeholder Subject 2.1: Data Structures in C++/Python (to be confirmed)",
+            "Placeholder Subject 2.2: Computer Organization & Architecture (to be confirmed)",
+            "Placeholder Subject 2.3: Operating Systems Fundamentals (to be confirmed)",
+            "Placeholder Subject 2.4: Coding Lab I (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "BCA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 3",
+          "title": "Placeholder: Object-Oriented & Database Systems",
+          "subjects": [
+            "Placeholder Subject 3.1: Object-Oriented Programming with Java (to be confirmed)",
+            "Placeholder Subject 3.2: Relational Database Systems (SQL) (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "BCA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 4",
+          "title": "Placeholder: Web Engineering & Networking",
+          "subjects": [
+            "Placeholder Subject 4.1: Web Engineering & Scripting (to be confirmed)",
+            "Placeholder Subject 4.2: Computer Networks (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "BCA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 5",
+          "title": "Placeholder: Analytics & Software Testing",
+          "subjects": [
+            "Placeholder Subject 5.1: Python & Applied Analytics (to be confirmed)",
+            "Placeholder Subject 5.2: Software Engineering & Testing (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "BCA Syllabus Draft (Pending)"
+        },
+        {
+          "semester": "Semester 6",
+          "title": "Placeholder: Cloud Computing & Capstone",
+          "subjects": [
+            "Placeholder Subject 6.1: Cloud Infrastructure & Security (to be confirmed)",
+            "Placeholder Subject 6.2: Major Software Capstone Project (to be confirmed)"
+          ],
+          "verified": false,
+          "source": "BCA Syllabus Draft (Pending)"
+        }
+      ],
+      "feeStructure": {
+        "total": { "value": "Placeholder: total fee to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" },
+        "perSemester": { "value": "Placeholder: per-semester fee to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" },
+        "emiNote": { "value": "Placeholder: Monthly EMI financing and merit waivers pending university fee circular.", "verified": false, "source": "Student Finance Partner Terms (Pending)" },
+        "breakdown": [
+          { "item": "Placeholder: Semester Tuition Fee", "amount": "Placeholder: to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" },
+          { "item": "Placeholder: Exam & Cloud Lab Fee", "amount": "Placeholder: to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" },
+          { "item": "Placeholder: Total Program Fee", "amount": "Placeholder: to be confirmed", "verified": false, "source": "University Fee Notification (Pending)" }
+        ]
+      },
+      "admissionSteps": [
+        { "step": 1, "title": "Placeholder: Portal Registration", "description": "Complete online inquiry & registration form.", "verified": false, "source": "Admissions Process Guide (Pending)" },
+        { "step": 2, "title": "Placeholder: Academic Document Upload", "description": "Upload 10+2 certificates & identity verification.", "verified": false, "source": "Admissions Process Guide (Pending)" },
+        { "step": 3, "title": "Placeholder: Fee Approval & LMS Access", "description": "Settle initial fee to activate LMS & coding sandboxes.", "verified": false, "source": "Admissions Process Guide (Pending)" }
+      ],
+      "careerOutcomes": [
+        { "role": "Placeholder: Junior Software Developer", "sector": "IT & Software Engineering", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Database Administrator", "sector": "Enterprise Data", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Web Application Developer", "sector": "Digital Platforms", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Technical Support Analyst", "sector": "Cloud & SaaS", "verified": false, "source": "Career Outcomes Draft (Pending)" }
+      ],
+      "faqs": [
+        {
+          "question": "Placeholder FAQ: Is Mathematics at 10+2 required for Online BCA?",
+          "answer": "Placeholder answer: Stream eligibility rules for non-mathematics applicants are pending official admissions circular confirmation.",
+          "verified": false,
+          "source": "BCA FAQ Draft (Pending)"
+        },
+        {
+          "question": "Placeholder FAQ: What is the fee per semester?",
+          "answer": "Placeholder answer: Semester fees are set to 'Placeholder: to be confirmed' until formally approved by university governance.",
+          "verified": false,
+          "source": "BCA FAQ Draft (Pending)"
+        }
+      ],
+      "relatedSlugs": ["online-mca-muj", "online-bba-muj", "online-bcom-muj"],
+      "verified": false,
+      "source": "Online Manipal Program Template Placeholder (Pending University Confirmation)"
+    },
+    {
+      "id": "bcom-muj",
+      "slug": "online-bcom-muj",
+      "name": "Online Bachelor of Commerce (B.Com)",
+      "shortName": "Online B.Com",
+      "level": "bachelors",
+      "degreeType": "Bachelor's",
+      "university": "Placeholder: Partner University Name (MUJ — to be confirmed)",
+      "accreditationBadge": "Placeholder: Accreditation Badge",
+      "isMostPopular": false,
+      "tag": "Accounting & Commerce",
+      "rating": "Placeholder",
+      "reviewCount": "To be confirmed",
+      "duration": "Placeholder: to be confirmed",
+      "fee": "Placeholder: to be confirmed",
+      "perSemester": "Placeholder: per-semester fee to be confirmed",
+      "eligibility": "Placeholder: 10+2 eligibility rules to be confirmed",
+      "scholarship": "Placeholder: scholarship policy to be confirmed",
+      "tagline": "Placeholder: Undergraduate degree in commerce, banking systems, corporate law, and business taxation (to be confirmed).",
+      "overview": [
+        "Placeholder overview paragraph 1: Builds solid grounding in accounting principles, GST taxation, banking regulations, and auditing.",
+        "Placeholder overview paragraph 2: Curriculum details and examination calendar await academic board sign-off."
+      ],
+      "highlights": ["Placeholder: Core commerce curriculum (to be confirmed)", "Placeholder: Pathway to CA / M.Com / MBA (to be confirmed)"],
+      "keyFacts": {
+        "duration": { "label": "Duration", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Calendar (Pending)" },
+        "fee": { "label": "Program Fee", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Finance (Pending)" },
+        "eligibility": { "label": "Eligibility", "value": "Placeholder: to be confirmed", "verified": false, "source": "University Admissions (Pending)" },
+        "mode": { "label": "Learning Mode", "value": "Placeholder: Online (to be confirmed)", "verified": false, "source": "UGC DEB Framework (Pending)" },
+        "intakes": { "label": "Intakes", "value": "Placeholder: to be confirmed", "verified": false, "source": "Admissions Calendar (Pending)" }
+      },
+      "specialisations": [
+        { "id": "bcom-acc", "title": "Placeholder: Accounting & Finance", "description": "Pending syllabus confirmation.", "verified": false, "source": "Board of Studies (Pending)" }
+      ],
+      "curriculum": [
+        { "semester": "Semester 1", "title": "Placeholder: Financial Accounting & Law", "subjects": ["Placeholder Subject 1.1: Financial Accounting I (to be confirmed)", "Placeholder Subject 1.2: Business Law (to be confirmed)"], "verified": false, "source": "Syllabus Draft (Pending)" },
+        { "semester": "Semester 2", "title": "Placeholder: Banking & Corporate Accounting", "subjects": ["Placeholder Subject 2.1: Corporate Accounting (to be confirmed)", "Placeholder Subject 2.2: Banking Systems (to be confirmed)"], "verified": false, "source": "Syllabus Draft (Pending)" }
+      ],
+      "feeStructure": {
+        "total": { "value": "Placeholder: to be confirmed", "verified": false, "source": "University Finance (Pending)" },
+        "perSemester": { "value": "Placeholder: to be confirmed", "verified": false, "source": "University Finance (Pending)" },
+        "emiNote": { "value": "Placeholder: EMI schedule pending confirmation.", "verified": false, "source": "University Finance (Pending)" },
+        "breakdown": [{ "item": "Placeholder: Tuition Fee per Semester", "amount": "Placeholder: to be confirmed", "verified": false, "source": "University Finance (Pending)" }]
+      },
+      "admissionSteps": [
+        { "step": 1, "title": "Placeholder: Registration", "description": "Submit application online.", "verified": false, "source": "Admissions Guide (Pending)" },
+        { "step": 2, "title": "Placeholder: Document Verification", "description": "Upload 10+2 certificates for confirmation.", "verified": false, "source": "Admissions Guide (Pending)" }
+      ],
+      "careerOutcomes": [
+        { "role": "Placeholder: Accounts Executive", "sector": "Finance & Audit", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Banking Associate", "sector": "Retail & Corporate Banking", "verified": false, "source": "Career Outcomes Draft (Pending)" }
+      ],
+      "faqs": [
+        { "question": "Placeholder FAQ: Is Online B.Com equivalent to regular B.Com?", "answer": "Placeholder answer: Final accreditation & regulatory wording is pending confirmation.", "verified": false, "source": "FAQ Draft (Pending)" }
+      ],
+      "relatedSlugs": ["online-mcom-muj", "online-bba-muj", "online-mba-muj"],
+      "verified": false,
+      "source": "Online Manipal Program Template Placeholder (Pending University Confirmation)"
+    },
+    {
+      "id": "pgcp-cloud-computing-mahe",
+      "slug": "pgcp-cloud-computing-mahe",
+      "name": "Post Graduate Certificate in Cloud Computing",
+      "shortName": "PGCP Cloud Computing",
+      "level": "certifications",
+      "degreeType": "Certificate",
+      "university": "Placeholder: Partner University Name (MAHE — to be confirmed)",
+      "accreditationBadge": "Placeholder: Certificate Badge",
+      "isMostPopular": false,
+      "tag": "Executive Upskilling",
+      "rating": "Placeholder",
+      "reviewCount": "To be confirmed",
+      "duration": "Placeholder: to be confirmed",
+      "fee": "Placeholder: to be confirmed",
+      "perSemester": "Placeholder: fee installments to be confirmed",
+      "eligibility": "Placeholder: technical eligibility criteria to be confirmed",
+      "scholarship": "Placeholder: scholarship policy to be confirmed",
+      "tagline": "Placeholder: Intensive executive certificate covering multi-cloud systems, containers, and site reliability engineering (to be confirmed).",
+      "overview": [
+        "Placeholder overview paragraph 1: Focused certificate for software engineers transitioning into cloud architecture and DevOps roles.",
+        "Placeholder overview paragraph 2: Lab tooling and duration schedules pending final sign-off."
+      ],
+      "highlights": ["Placeholder: Multi-cloud hands-on architecture (to be confirmed)", "Placeholder: Container & Kubernetes labs (to be confirmed)"],
+      "keyFacts": {
+        "duration": { "label": "Duration", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Certificate Catalog (Pending)" },
+        "fee": { "label": "Program Fee", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" },
+        "eligibility": { "label": "Eligibility", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Admissions (Pending)" },
+        "mode": { "label": "Learning Mode", "value": "Placeholder: Online (to be confirmed)", "verified": false, "source": "MAHE Framework (Pending)" },
+        "intakes": { "label": "Intakes", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Calendar (Pending)" }
+      },
+      "specialisations": [
+        { "id": "cert-aws", "title": "Placeholder: Cloud Native Infrastructure", "description": "Pending syllabus confirmation.", "verified": false, "source": "MAHE Board (Pending)" }
+      ],
+      "curriculum": [
+        { "semester": "Term 1", "title": "Placeholder: Cloud Foundations & Containers", "subjects": ["Placeholder Subject 1.1: Distributed Infrastructure (to be confirmed)", "Placeholder Subject 1.2: Docker & Kubernetes (to be confirmed)"], "verified": false, "source": "Syllabus Draft (Pending)" },
+        { "semester": "Term 2", "title": "Placeholder: Security & Multi-Cloud Capstone", "subjects": ["Placeholder Subject 2.1: Cloud Security & IAM (to be confirmed)", "Placeholder Subject 2.2: Capstone Architecture (to be confirmed)"], "verified": false, "source": "Syllabus Draft (Pending)" }
+      ],
+      "feeStructure": {
+        "total": { "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" },
+        "perSemester": { "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" },
+        "emiNote": { "value": "Placeholder: Installment rules pending confirmation.", "verified": false, "source": "MAHE Finance (Pending)" },
+        "breakdown": [{ "item": "Placeholder: Certificate Program Fee", "amount": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" }]
+      },
+      "admissionSteps": [
+        { "step": 1, "title": "Placeholder: Apply Online", "description": "Submit engineering/IT experience profile.", "verified": false, "source": "MAHE Admissions (Pending)" },
+        { "step": 2, "title": "Placeholder: Seat Confirmation", "description": "Complete verification and fee deposit.", "verified": false, "source": "MAHE Admissions (Pending)" }
+      ],
+      "careerOutcomes": [
+        { "role": "Placeholder: Cloud Architect", "sector": "Cloud & Infrastructure", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: DevOps Engineer", "sector": "Platform Engineering", "verified": false, "source": "Career Outcomes Draft (Pending)" }
+      ],
+      "faqs": [
+        { "question": "Placeholder FAQ: Does this require prior cloud experience?", "answer": "Placeholder answer: Prerequisites await official departmental confirmation.", "verified": false, "source": "FAQ Draft (Pending)" }
+      ],
+      "relatedSlugs": ["pgcp-data-science-mahe", "online-mca-muj", "pgcp-fintech-muj"],
+      "verified": false,
+      "source": "Online Manipal Program Template Placeholder (Pending University Confirmation)"
+    },
+    {
+      "id": "pgcp-data-science-mahe",
+      "slug": "pgcp-data-science-mahe",
+      "name": "Post Graduate Certificate in Data Science & ML",
+      "shortName": "PGCP Data Science",
+      "level": "certifications",
+      "degreeType": "Certificate",
+      "university": "Placeholder: Partner University Name (MAHE — to be confirmed)",
+      "accreditationBadge": "Placeholder: Certificate Badge",
+      "isMostPopular": true,
+      "tag": "In-Demand Skill",
+      "rating": "Placeholder",
+      "reviewCount": "To be confirmed",
+      "duration": "Placeholder: to be confirmed",
+      "fee": "Placeholder: to be confirmed",
+      "perSemester": "Placeholder: fee installments to be confirmed",
+      "eligibility": "Placeholder: analytical graduation eligibility to be confirmed",
+      "scholarship": "Placeholder: scholarship policy to be confirmed",
+      "tagline": "Placeholder: Applied machine learning, Python statistical modeling, and neural networks executive certificate (to be confirmed).",
+      "overview": [
+        "Placeholder overview paragraph 1: Bridges foundational analytics with modern machine learning systems.",
+        "Placeholder overview paragraph 2: Duration, tool licenses, and fee plans await university review."
+      ],
+      "highlights": ["Placeholder: End-to-end ML project capstone (to be confirmed)", "Placeholder: Weekend mentor workshops (to be confirmed)"],
+      "keyFacts": {
+        "duration": { "label": "Duration", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Catalog (Pending)" },
+        "fee": { "label": "Program Fee", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" },
+        "eligibility": { "label": "Eligibility", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Admissions (Pending)" },
+        "mode": { "label": "Learning Mode", "value": "Placeholder: Online (to be confirmed)", "verified": false, "source": "MAHE Framework (Pending)" },
+        "intakes": { "label": "Intakes", "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Calendar (Pending)" }
+      },
+      "specialisations": [
+        { "id": "cert-ml", "title": "Placeholder: Applied Machine Learning", "description": "Pending syllabus confirmation.", "verified": false, "source": "MAHE Board (Pending)" }
+      ],
+      "curriculum": [
+        { "semester": "Term 1", "title": "Placeholder: Data Engineering & Python", "subjects": ["Placeholder Subject 1.1: Statistical Modeling (to be confirmed)", "Placeholder Subject 1.2: Data Wrangling & Visualization (to be confirmed)"], "verified": false, "source": "Syllabus Draft (Pending)" },
+        { "semester": "Term 2", "title": "Placeholder: Deep Learning & Capstone", "subjects": ["Placeholder Subject 2.1: Neural Networks (to be confirmed)", "Placeholder Subject 2.2: Applied ML Project (to be confirmed)"], "verified": false, "source": "Syllabus Draft (Pending)" }
+      ],
+      "feeStructure": {
+        "total": { "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" },
+        "perSemester": { "value": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" },
+        "emiNote": { "value": "Placeholder: EMI schedule pending confirmation.", "verified": false, "source": "MAHE Finance (Pending)" },
+        "breakdown": [{ "item": "Placeholder: Certificate Program Fee", "amount": "Placeholder: to be confirmed", "verified": false, "source": "MAHE Finance (Pending)" }]
+      },
+      "admissionSteps": [
+        { "step": 1, "title": "Placeholder: Online Inquiry", "description": "Submit graduate transcript details.", "verified": false, "source": "MAHE Admissions (Pending)" },
+        { "step": 2, "title": "Placeholder: Confirmation", "description": "Complete approval and seat reservation.", "verified": false, "source": "MAHE Admissions (Pending)" }
+      ],
+      "careerOutcomes": [
+        { "role": "Placeholder: ML Engineer", "sector": "AI & Data Products", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Senior Data Analyst", "sector": "Consulting & Analytics", "verified": false, "source": "Career Outcomes Draft (Pending)" }
+      ],
+      "faqs": [
+        { "question": "Placeholder FAQ: Is credit transfer available to M.Sc Data Science?", "answer": "Placeholder answer: Credit articulation policies are pending academic senate review.", "verified": false, "source": "FAQ Draft (Pending)" }
+      ],
+      "relatedSlugs": ["online-msc-data-science-mahe", "pgcp-cloud-computing-mahe", "online-mca-muj"],
+      "verified": false,
+      "source": "Online Manipal Program Template Placeholder (Pending University Confirmation)"
+    },
+    {
+      "id": "pgcp-fintech-muj",
+      "slug": "pgcp-fintech-muj",
+      "name": "Post Graduate Certificate in FinTech",
+      "shortName": "PGCP FinTech",
+      "level": "certifications",
+      "degreeType": "Certificate",
+      "university": "Placeholder: Partner University Name (MUJ — to be confirmed)",
+      "accreditationBadge": "Placeholder: Certificate Badge",
+      "isMostPopular": false,
+      "tag": "Banking Innovation",
+      "rating": "Placeholder",
+      "reviewCount": "To be confirmed",
+      "duration": "Placeholder: to be confirmed",
+      "fee": "Placeholder: to be confirmed",
+      "perSemester": "Placeholder: fee installments to be confirmed",
+      "eligibility": "Placeholder: commerce/management/engineering graduate eligibility to be confirmed",
+      "scholarship": "Placeholder: scholarship policy to be confirmed",
+      "tagline": "Placeholder: Executive specialization in digital payments, regtech, and modern financial platforms (to be confirmed).",
+      "overview": [
+        "Placeholder overview paragraph 1: Explores blockchain settlement systems, digital lending risk engines, and regulatory frameworks.",
+        "Placeholder overview paragraph 2: Program fees, module length, and certificate issue criteria await official confirmation."
+      ],
+      "highlights": ["Placeholder: Digital banking & payment APIs (to be confirmed)", "Placeholder: RegTech & compliance focus (to be confirmed)"],
+      "keyFacts": {
+        "duration": { "label": "Duration", "value": "Placeholder: to be confirmed", "verified": false, "source": "MUJ Catalog (Pending)" },
+        "fee": { "label": "Program Fee", "value": "Placeholder: to be confirmed", "verified": false, "source": "MUJ Finance (Pending)" },
+        "eligibility": { "label": "Eligibility", "value": "Placeholder: to be confirmed", "verified": false, "source": "MUJ Admissions (Pending)" },
+        "mode": { "label": "Learning Mode", "value": "Placeholder: Online (to be confirmed)", "verified": false, "source": "MUJ Framework (Pending)" },
+        "intakes": { "label": "Intakes", "value": "Placeholder: to be confirmed", "verified": false, "source": "MUJ Calendar (Pending)" }
+      },
+      "specialisations": [
+        { "id": "cert-regtech", "title": "Placeholder: Digital Payments & RegTech", "description": "Pending syllabus confirmation.", "verified": false, "source": "MUJ Board (Pending)" }
+      ],
+      "curriculum": [
+        { "semester": "Term 1", "title": "Placeholder: Digital Financial Ecosystem", "subjects": ["Placeholder Subject 1.1: Digital Banking Systems (to be confirmed)", "Placeholder Subject 1.2: Payment Rail Architectures (to be confirmed)"], "verified": false, "source": "Syllabus Draft (Pending)" },
+        { "semester": "Term 2", "title": "Placeholder: AI Risk & Compliance", "subjects": ["Placeholder Subject 2.1: Algorithmic Credit Risk (to be confirmed)", "Placeholder Subject 2.2: FinTech Capstone (to be confirmed)"], "verified": false, "source": "Syllabus Draft (Pending)" }
+      ],
+      "feeStructure": {
+        "total": { "value": "Placeholder: to be confirmed", "verified": false, "source": "MUJ Finance (Pending)" },
+        "perSemester": { "value": "Placeholder: to be confirmed", "verified": false, "source": "MUJ Finance (Pending)" },
+        "emiNote": { "value": "Placeholder: Financing terms pending confirmation.", "verified": false, "source": "MUJ Finance (Pending)" },
+        "breakdown": [{ "item": "Placeholder: Certificate Fee", "amount": "Placeholder: to be confirmed", "verified": false, "source": "MUJ Finance (Pending)" }]
+      },
+      "admissionSteps": [
+        { "step": 1, "title": "Placeholder: Register", "description": "Complete online profile.", "verified": false, "source": "MUJ Admissions (Pending)" },
+        { "step": 2, "title": "Placeholder: Enroll", "description": "Confirm documents & fee.", "verified": false, "source": "MUJ Admissions (Pending)" }
+      ],
+      "careerOutcomes": [
+        { "role": "Placeholder: FinTech Product Manager", "sector": "Digital Banking & Payments", "verified": false, "source": "Career Outcomes Draft (Pending)" },
+        { "role": "Placeholder: Risk & Compliance Specialist", "sector": "Financial Services", "verified": false, "source": "Career Outcomes Draft (Pending)" }
+      ],
+      "faqs": [
+        { "question": "Placeholder FAQ: Who should enroll in PGCP FinTech?", "answer": "Placeholder answer: Target experience level is pending confirmation.", "verified": false, "source": "FAQ Draft (Pending)" }
+      ],
+      "relatedSlugs": ["online-mba-muj", "online-mcom-muj", "pgcp-cloud-computing-mahe"],
+      "verified": false,
+      "source": "Online Manipal Program Template Placeholder (Pending University Confirmation)"
+    }
+  ]
+}
