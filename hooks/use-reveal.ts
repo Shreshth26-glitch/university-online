@@ -43,8 +43,8 @@ function getSharedObserver(): IntersectionObserver | null {
 }
 
 /**
- * Scroll-reveal hook using passive async IntersectionObserver callbacks without
- * forced synchronous layout reads (getBoundingClientRect) or mount re-renders.
+ * Scroll-reveal hook that defers IntersectionObserver attachment until first scroll
+ * so off-screen content-visibility: auto sections are never forced to lay out on initial load.
  */
 export function useReveal({
   staggerIndex = 0,
@@ -58,41 +58,45 @@ export function useReveal({
     const element = ref.current;
     if (!element || !enabled || getPrefersReducedMotion()) return;
 
-    const observer = getSharedObserver();
-    if (!observer) return;
+    const armObserver = () => {
+      const observer = getSharedObserver();
+      if (!observer) return;
 
-    let initialized = false;
+      let initialized = false;
 
-    observerHandlers.set(element, (isIntersecting) => {
-      if (!initialized) {
-        initialized = true;
-        if (isIntersecting) {
-          // Already in view on initial observation: keep visible and stop observing
-          observerHandlers.delete(element);
-          observer.unobserve(element);
+      observerHandlers.set(element, (isIntersecting) => {
+        if (!initialized) {
+          initialized = true;
+          if (isIntersecting) {
+            observerHandlers.delete(element);
+            observer.unobserve(element);
+            return;
+          }
+          element.style.opacity = "0";
+          element.style.transform = "translateY(16px)";
+          element.style.transitionProperty = "opacity, transform";
+          element.style.transitionDuration = "400ms";
+          element.style.transitionTimingFunction =
+            "cubic-bezier(0.16, 1, 0.3, 1)";
+          element.style.transitionDelay = `${delayMs}ms`;
           return;
         }
-        // Below the fold on initial load: arm entrance transition cleanly
-        element.style.opacity = "0";
-        element.style.transform = "translateY(16px)";
-        element.style.transitionProperty = "opacity, transform";
-        element.style.transitionDuration = "400ms";
-        element.style.transitionTimingFunction = "cubic-bezier(0.16, 1, 0.3, 1)";
-        element.style.transitionDelay = `${delayMs}ms`;
-        return;
-      }
 
-      if (isIntersecting) {
-        element.style.opacity = "1";
-        element.style.transform = "translateY(0)";
-        observerHandlers.delete(element);
-        observer.unobserve(element);
-      }
-    });
+        if (isIntersecting) {
+          element.style.opacity = "1";
+          element.style.transform = "translateY(0)";
+          observerHandlers.delete(element);
+          observer.unobserve(element);
+        }
+      });
 
-    observer.observe(element);
+      observer.observe(element);
+    };
+
+    window.addEventListener("scroll", armObserver, { once: true, passive: true });
 
     return () => {
+      window.removeEventListener("scroll", armObserver);
       observerHandlers.delete(element);
       sharedObserver?.unobserve(element);
     };

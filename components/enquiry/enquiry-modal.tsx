@@ -78,7 +78,7 @@ export function EnquiryModal({ initialDetail = null }: EnquiryModalProps) {
 
       if (e.key === "Tab" && dialogRef.current) {
         const focusable = dialogRef.current.querySelectorAll<HTMLElement>(
-          'button:not([disabled]), [href], input:not([type="hidden"]):not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])'
+          'button:not([disabled]), [href], input:not([type="hidden"]):not([disabled]):not([tabindex="-1"]), select:not([disabled]):not([tabindex="-1"]), [tabindex]:not([tabindex="-1"])'
         );
         if (focusable.length === 0) return;
 
@@ -102,11 +102,16 @@ export function EnquiryModal({ initialDetail = null }: EnquiryModalProps) {
     window.addEventListener("keydown", handleKeyDown);
 
     const focusTimer = setTimeout(() => {
-      const firstField = dialogRef.current?.querySelector<HTMLElement>(
-        'input:not([type="hidden"]), select, button'
-      );
+      const firstField =
+        dialogRef.current?.querySelector<HTMLElement>(
+          'input:not([type="hidden"]):not([tabindex="-1"])'
+        ) ||
+        dialogRef.current?.querySelector<HTMLElement>(
+          'select:not([tabindex="-1"])'
+        ) ||
+        dialogRef.current?.querySelector<HTMLElement>("button");
       firstField?.focus();
-    }, 40);
+    }, 60);
 
     return () => {
       clearTimeout(focusTimer);

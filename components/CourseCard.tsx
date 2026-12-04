@@ -1,6 +1,5 @@
 import * as React from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { Badge } from "./ui/Badge";
 import { EnquireButton } from "./ui/enquire-button";
 import {
@@ -46,12 +45,14 @@ export function CourseCard({ program }: CourseCardProps) {
       <div>
         {/* Fixed 16/10 Aspect Ratio Visual Placeholder with explicit dimensions */}
         <div className="relative aspect-16/10 bg-[var(--tint)] border-b border-[var(--border)] overflow-hidden select-none">
-          <Image
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
             src="/images/program-placeholder.svg"
             alt={`${program.name} program visual placeholder`}
             width={640}
             height={400}
             loading="lazy"
+            decoding="async"
             className="w-full h-full object-cover"
           />
 

@@ -466,7 +466,7 @@ export function EnquiryForm({
           {/* 4. Course (Select) */}
           <Select
             label="Course"
-            placeholder="Select a course"
+            placeholder={lockCourse ? undefined : "Select a course"}
             options={courseOptions}
             required
             compact={isModal}

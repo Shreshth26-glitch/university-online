@@ -3,8 +3,7 @@
 import * as React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import siteData from "@/data/site.json";
-import { Button } from "./ui/Button";
+import { NAV_DATA } from "@/lib/data/nav-data";
 import { Phone, Mail, Menu, X, ArrowUpRight } from "lucide-react";
 import { scrollToSection } from "@/lib/scroll";
 import { openEnquiryModal, prefetchEnquiryModal } from "@/lib/enquiry";
@@ -36,29 +35,38 @@ export function Navbar() {
       return;
     }
 
-    const sections = siteData.navigation.mainNav
-      .filter((item) => item.href.startsWith("#"))
-      .map((item) => document.getElementById(item.id))
-      .filter((el): el is HTMLElement => el !== null);
+    let observer: IntersectionObserver | null = null;
 
-    if (sections.length === 0) return;
+    const startObserving = () => {
+      const sections = NAV_DATA.mainNav
+        .filter((item) => item.href.startsWith("#"))
+        .map((item) => document.getElementById(item.id))
+        .filter((el): el is HTMLElement => el !== null);
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setActiveSection(entry.target.id);
-          }
-        });
-      },
-      {
-        rootMargin: "-20% 0px -70% 0px",
-        threshold: 0,
-      }
-    );
+      if (sections.length === 0) return;
 
-    sections.forEach((section) => observer.observe(section));
-    return () => observer.disconnect();
+      observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              setActiveSection(entry.target.id);
+            }
+          });
+        },
+        {
+          rootMargin: "-20% 0px -70% 0px",
+          threshold: 0,
+        }
+      );
+
+      sections.forEach((section) => observer?.observe(section));
+    };
+
+    window.addEventListener("scroll", startObserving, { once: true, passive: true });
+    return () => {
+      window.removeEventListener("scroll", startObserving);
+      observer?.disconnect();
+    };
   }, [isHomePage]);
 
   React.useEffect(() => {
@@ -134,27 +142,27 @@ export function Navbar() {
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-[var(--primary)]" />
             <span className="font-semibold text-[var(--heading)]">
-              {siteData.navigation.topBar.announcement}
+              {NAV_DATA.announcement}
             </span>
           </div>
           <div className="flex items-center gap-6">
             <a
-              href={`tel:${siteData.site.contact.phone.replace(/\s+/g, "")}`}
+              href={`tel:${NAV_DATA.contactPhone.replace(/\s+/g, "")}`}
               className="inline-flex items-center gap-1.5 hover:text-[var(--primary)] transition-opacity duration-150"
             >
               <Phone className="w-3.5 h-3.5 text-[var(--primary)]" aria-hidden="true" />
-              <span>{siteData.site.contact.phone}</span>
+              <span>{NAV_DATA.contactPhone}</span>
             </a>
             <a
-              href={`mailto:${siteData.site.contact.email}`}
+              href={`mailto:${NAV_DATA.contactEmail}`}
               className="inline-flex items-center gap-1.5 hover:text-[var(--primary)] transition-opacity duration-150"
             >
               <Mail className="w-3.5 h-3.5 text-[var(--primary)]" aria-hidden="true" />
-              <span>{siteData.site.contact.email}</span>
+              <span>{NAV_DATA.contactEmail}</span>
             </a>
             <div className="h-3 w-px bg-[var(--border)]" aria-hidden="true" />
             <div className="flex items-center gap-4">
-              {siteData.navigation.topBar.links.map((link, idx) => (
+              {NAV_DATA.topBarLinks.map((link, idx) => (
                 <Link
                   key={idx}
                   href={link.href}
@@ -201,7 +209,7 @@ export function Navbar() {
 
           {/* Desktop Navigation Links */}
           <div className="hidden lg:flex items-center gap-1 xl:gap-2">
-            {siteData.navigation.mainNav.map((item) => {
+            {NAV_DATA.mainNav.map((item) => {
               const isRouteActive =
                 item.href.startsWith("/") && pathname.startsWith(item.href);
               const isSectionActive = isHomePage && activeSection === item.id;
@@ -235,7 +243,7 @@ export function Navbar() {
               onClick={() => openEnquiryModal({ section: "navbar" })}
               className="inline-flex items-center justify-center font-semibold rounded-[8px] transition-[transform,opacity] duration-100 ease-in-out active:scale-[0.98] bg-[var(--primary)] text-[var(--primary-contrast)] hover:opacity-90 shadow-sm h-11 px-5 text-base min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] cursor-pointer"
             >
-              {siteData.navigation.cta.label}
+              {NAV_DATA.ctaLabel}
             </button>
           </div>
 
@@ -298,7 +306,7 @@ export function Navbar() {
 
           <div className="site-container py-6 flex-1 flex flex-col justify-between">
             <div className="space-y-1">
-              {siteData.navigation.mainNav.map((item) => {
+              {NAV_DATA.mainNav.map((item) => {
                 const isRouteActive =
                   item.href.startsWith("/") && pathname.startsWith(item.href);
                 const isSectionActive = isHomePage && activeSection === item.id;
@@ -334,25 +342,25 @@ export function Navbar() {
                 }}
                 className="w-full h-12 min-h-[48px] px-7 text-base font-semibold rounded-[8px] bg-[var(--primary)] text-[var(--primary-contrast)] hover:opacity-90 shadow-sm inline-flex items-center justify-center transition-[transform,opacity] duration-100 active:scale-[0.98] cursor-pointer"
               >
-                {siteData.navigation.cta.label}
+                {NAV_DATA.ctaLabel}
               </button>
 
               <div className="p-4 rounded-[12px] bg-[var(--bg-alt)] border border-[var(--border)] text-sm space-y-2">
                 <div className="font-semibold text-[var(--heading)]">Admissions Helpline</div>
                 <div className="flex flex-col gap-1 text-[var(--text)]">
                   <a
-                    href={`tel:${siteData.site.contact.phone.replace(/\s+/g, "")}`}
+                    href={`tel:${NAV_DATA.contactPhone.replace(/\s+/g, "")}`}
                     className="flex items-center gap-2 hover:text-[var(--primary)] py-1 min-h-[44px]"
                   >
                     <Phone className="w-4 h-4 text-[var(--primary)]" aria-hidden="true" />
-                    <span>{siteData.site.contact.phone}</span>
+                    <span>{NAV_DATA.contactPhone}</span>
                   </a>
                   <a
-                    href={`mailto:${siteData.site.contact.email}`}
+                    href={`mailto:${NAV_DATA.contactEmail}`}
                     className="flex items-center gap-2 hover:text-[var(--primary)] py-1 min-h-[44px]"
                   >
                     <Mail className="w-4 h-4 text-[var(--primary)]" aria-hidden="true" />
-                    <span>{siteData.site.contact.email}</span>
+                    <span>{NAV_DATA.contactEmail}</span>
                   </a>
                 </div>
               </div>

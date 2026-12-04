@@ -117,33 +117,22 @@ export function ProgramsTabs({
         Showing {activePrograms.length} {currentTab.label.toLowerCase()}
       </div>
 
-      {/* Tab content swap with CSS Grid stacking to reserve height of the tallest panel */}
-      <div className="grid grid-cols-1 grid-rows-1 items-start">
-        {tabs.map((tab) => {
-          const isSelected = tab.id === activeTabId;
-          const tabPrograms = programs.filter((p) => p.level === tab.id);
-
-          return (
-            <div
-              key={tab.id}
-              role="tabpanel"
-              id={`panel-${tab.id}`}
-              aria-labelledby={`tab-${tab.id}`}
-              tabIndex={isSelected ? 0 : -1}
-              className={`col-start-1 row-start-1 w-full transition-opacity duration-200 ease-in-out ${
-                isSelected
-                  ? "opacity-100 visible z-10"
-                  : "opacity-0 invisible pointer-events-none -z-10"
-              }`}
-            >
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
-                {tabPrograms.map((program) => (
-                  <CourseCard key={program.id} program={program} />
-                ))}
-              </div>
-            </div>
-          );
-        })}
+      {/* Tab content swap with 200ms fade and height reservation */}
+      <div className="min-h-[560px]">
+        <div
+          key={currentTab.id}
+          role="tabpanel"
+          id={`panel-${currentTab.id}`}
+          aria-labelledby={`tab-${currentTab.id}`}
+          tabIndex={0}
+          className="w-full animate-step-enter"
+        >
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+            {activePrograms.map((program) => (
+              <CourseCard key={program.id} program={program} />
+            ))}
+          </div>
+        </div>
       </div>
     </div>
   );

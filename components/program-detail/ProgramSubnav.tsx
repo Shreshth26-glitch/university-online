@@ -35,29 +35,38 @@ export function ProgramSubnav() {
   }, []);
 
   React.useEffect(() => {
-    const sections = subnavItems
-      .map((item) => document.getElementById(item.id))
-      .filter((el): el is HTMLElement => el !== null);
+    let observer: IntersectionObserver | null = null;
 
-    if (sections.length === 0) return;
+    const startObserving = () => {
+      const sections = subnavItems
+        .map((item) => document.getElementById(item.id))
+        .filter((el): el is HTMLElement => el !== null);
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setActiveId(entry.target.id);
-            centerActiveTab(entry.target.id);
-          }
-        });
-      },
-      {
-        rootMargin: "-25% 0px -65% 0px",
-        threshold: 0,
-      }
-    );
+      if (sections.length === 0) return;
 
-    sections.forEach((sec) => observer.observe(sec));
-    return () => observer.disconnect();
+      observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              setActiveId(entry.target.id);
+              centerActiveTab(entry.target.id);
+            }
+          });
+        },
+        {
+          rootMargin: "-25% 0px -65% 0px",
+          threshold: 0,
+        }
+      );
+
+      sections.forEach((sec) => observer?.observe(sec));
+    };
+
+    window.addEventListener("scroll", startObserving, { once: true, passive: true });
+    return () => {
+      window.removeEventListener("scroll", startObserving);
+      observer?.disconnect();
+    };
   }, [centerActiveTab]);
 
   const handleClick = (

@@ -30,8 +30,10 @@ export function PartnersMarquee() {
         </Reveal>
       </div>
 
-      {/* Marquee Track Container: Clipped & Edge-masked */}
+      {/* Marquee Track Container: Clipped & Edge-faded */}
       <div className="w-full overflow-hidden mask-marquee py-4">
+        <div className="pointer-events-none hidden sm:block absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-[var(--bg)] to-transparent z-10" aria-hidden="true" />
+        <div className="pointer-events-none hidden sm:block absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-[var(--bg)] to-transparent z-10" aria-hidden="true" />
         {/* Animated Row (switches to wrapped static grid on prefers-reduced-motion) */}
         <div className="animate-marquee flex items-center gap-4 sm:gap-6 motion-reduce:hidden">
           {/* Primary List: Fully accessible */}

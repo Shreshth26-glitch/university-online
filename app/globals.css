@@ -109,6 +109,11 @@ p {
   contain-intrinsic-size: auto 650px;
 }
 
+.course-section-lazy {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 480px;
+}
+
 footer#footer {
   content-visibility: auto;
   contain-intrinsic-size: auto 500px;
@@ -144,8 +149,7 @@ footer#footer {
 .animate-marquee {
   display: flex;
   width: max-content;
-  animation: marquee-scroll 40s linear infinite;
-  will-change: transform;
+  animation: marquee-scroll 40s linear 4s infinite;
 }
 
 .animate-marquee:hover,
@@ -155,8 +159,7 @@ footer#footer {
 
 /* Edge fade mask for marquee */
 .mask-marquee {
-  mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
-  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+  position: relative;
 }
 
 /* Step transition animation (200ms fade + 8px slide, transform and opacity only) */

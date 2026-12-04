@@ -1,7 +1,6 @@
 import * as React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import dynamic from "next/dynamic";
 import { notFound } from "next/navigation";
 import siteData from "@/data/site.json";
@@ -297,12 +296,13 @@ export default async function ProgramDetailPage({ params }: PageProps) {
               {/* Neutral Hero Placeholder Visual (explicit dimensions, above fold eager) */}
               <div className="lg:col-span-5">
                 <div className="rounded-[12px] overflow-hidden border border-[var(--border)] bg-[var(--card)] shadow-sm">
-                  <Image
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
                     src="/images/program-placeholder.svg"
                     alt={`${program.name} degree overview visual placeholder`}
                     width={640}
                     height={400}
-                    priority
+                    fetchPriority="high"
                     className="w-full h-auto object-cover"
                   />
                 </div>
@@ -324,7 +324,7 @@ export default async function ProgramDetailPage({ params }: PageProps) {
               {/* d. Overview */}
               <section
                 id="overview"
-                className="scroll-mt-[140px] lg:scroll-mt-[176px]"
+                className="scroll-mt-[140px] lg:scroll-mt-[176px] course-section-lazy"
                 aria-labelledby="overview-heading"
               >
                 <div className="text-xs font-bold uppercase tracking-wider text-[var(--primary)] mb-2">
@@ -360,7 +360,7 @@ export default async function ProgramDetailPage({ params }: PageProps) {
               {/* e. Specialisations */}
               <section
                 id="specialisations"
-                className="scroll-mt-[140px] lg:scroll-mt-[176px]"
+                className="scroll-mt-[140px] lg:scroll-mt-[176px] course-section-lazy"
                 aria-labelledby="specialisations-heading"
               >
                 <div className="text-xs font-bold uppercase tracking-wider text-[var(--primary)] mb-2">
@@ -393,7 +393,7 @@ export default async function ProgramDetailPage({ params }: PageProps) {
               {/* f. Curriculum */}
               <section
                 id="curriculum"
-                className="scroll-mt-[140px] lg:scroll-mt-[176px]"
+                className="scroll-mt-[140px] lg:scroll-mt-[176px] course-section-lazy"
                 aria-labelledby="curriculum-heading"
               >
                 <div className="text-xs font-bold uppercase tracking-wider text-[var(--primary)] mb-2">
@@ -415,7 +415,7 @@ export default async function ProgramDetailPage({ params }: PageProps) {
               {/* g. Fee Structure */}
               <section
                 id="fees"
-                className="scroll-mt-[140px] lg:scroll-mt-[176px]"
+                className="scroll-mt-[140px] lg:scroll-mt-[176px] course-section-lazy"
                 aria-labelledby="fees-heading"
               >
                 <div className="text-xs font-bold uppercase tracking-wider text-[var(--primary)] mb-2">
@@ -528,7 +528,7 @@ export default async function ProgramDetailPage({ params }: PageProps) {
               {/* h. Admission Process */}
               <section
                 id="admission"
-                className="scroll-mt-[140px] lg:scroll-mt-[176px]"
+                className="scroll-mt-[140px] lg:scroll-mt-[176px] course-section-lazy"
                 aria-labelledby="admission-heading"
               >
                 <div className="text-xs font-bold uppercase tracking-wider text-[var(--primary)] mb-2">
@@ -570,7 +570,7 @@ export default async function ProgramDetailPage({ params }: PageProps) {
               {/* i. Career Outcomes */}
               <section
                 id="careers"
-                className="scroll-mt-[140px] lg:scroll-mt-[176px]"
+                className="scroll-mt-[140px] lg:scroll-mt-[176px] course-section-lazy"
                 aria-labelledby="careers-heading"
               >
                 <div className="text-xs font-bold uppercase tracking-wider text-[var(--primary)] mb-2">
@@ -609,7 +609,7 @@ export default async function ProgramDetailPage({ params }: PageProps) {
               {/* j. Program FAQ */}
               <section
                 id="faq"
-                className="scroll-mt-[140px] lg:scroll-mt-[176px]"
+                className="scroll-mt-[140px] lg:scroll-mt-[176px] course-section-lazy"
                 aria-labelledby="faq-heading"
               >
                 <div className="text-xs font-bold uppercase tracking-wider text-[var(--primary)] mb-2">

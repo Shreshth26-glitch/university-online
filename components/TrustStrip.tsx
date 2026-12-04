@@ -7,7 +7,6 @@ import {
   Users,
   GraduationCap,
 } from "lucide-react";
-import { Reveal } from "./ui/reveal";
 
 const iconMap = {
   ShieldCheck,
@@ -28,7 +27,6 @@ export function TrustStrip() {
       className="w-full bg-[var(--bg-alt)] py-4 md:py-6"
     >
       <div className="site-container">
-        <Reveal>
           {/* Desktop Single-Row Layout with Vertical Dividers */}
           <div className="hidden md:grid md:grid-cols-5 divide-x divide-[var(--border)] items-center">
             {trustStrip.items.map((item, idx) => {
@@ -101,7 +99,6 @@ export function TrustStrip() {
               aria-hidden="true"
             />
           </div>
-        </Reveal>
       </div>
     </section>
   );

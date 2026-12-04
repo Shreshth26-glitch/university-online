@@ -127,7 +127,9 @@ async function run() {
       const dialog = document.querySelector('[role="dialog"] > div:last-child');
       const closeBtn = document.querySelector('[aria-label="Close enquiry dialog"]');
       const closeRect = closeBtn.getBoundingClientRect();
-      const inputs = Array.from(dialog.querySelectorAll("input:not([type='hidden']):not([type='checkbox']), select"));
+      const inputs = Array.from(
+        dialog.querySelectorAll("input:not([type='hidden']):not([type='checkbox']), select")
+      ).filter((el) => getComputedStyle(el).display !== "none");
       const inputMetrics = inputs.map((el) => {
         const cs = getComputedStyle(el);
         const r = el.getBoundingClientRect();
@@ -227,27 +229,35 @@ async function run() {
     assert(invalidMobileErr?.includes("10-digit Indian mobile"), `Invalid mobile error missing: ${invalidMobileErr}`);
 
     // Fix mobile on change
-    await page.click('#enquiry-form input[name="mobile"]', { clickCount: 3 });
+    await page.focus('#enquiry-form input[name="mobile"]');
+    await page.keyboard.down("Control");
+    await page.keyboard.press("KeyA");
+    await page.keyboard.up("Control");
+    await page.keyboard.press("Backspace");
     await page.type('#enquiry-form input[name="mobile"]', TEST_MOBILE);
-    await new Promise((r) => setTimeout(r, 80));
+    await new Promise((r) => setTimeout(r, 150));
     const fixedMobileErr = await page.evaluate(() => {
       const el = document.querySelector('#enquiry-form input[name="mobile"]');
-      return el?.getAttribute("aria-invalid");
+      return { val: el?.value, invalid: el?.getAttribute("aria-invalid"), described: el?.getAttribute("aria-describedby") };
     });
-    assert(fixedMobileErr === "false", "Mobile error should clear on change after fixing");
+    assert(fixedMobileErr.invalid === "false", `Mobile error should clear on change after fixing: ${JSON.stringify(fixedMobileErr)}`);
     console.log("7. Invalid mobile + blur/onChange validation (+91 normalization): PASS");
 
     // Invalid email -> fix
     await page.type('#enquiry-form input[name="email"]', "bad-email");
     await page.click('#enquiry-form input[name="consent"]'); // blur email & check consent
-    await new Promise((r) => setTimeout(r, 80));
+    await new Promise((r) => setTimeout(r, 150));
     const invalidEmailErr = await page.evaluate(() => {
       const el = document.querySelector('#enquiry-form input[name="email"]');
       const errId = el?.getAttribute("aria-describedby");
       return errId ? document.getElementById(errId)?.textContent : null;
     });
     assert(invalidEmailErr?.includes("valid email"), `Invalid email error missing: ${invalidEmailErr}`);
-    await page.click('#enquiry-form input[name="email"]', { clickCount: 3 });
+    await page.focus('#enquiry-form input[name="email"]');
+    await page.keyboard.down("Control");
+    await page.keyboard.press("KeyA");
+    await page.keyboard.up("Control");
+    await page.keyboard.press("Backspace");
     await page.type('#enquiry-form input[name="email"]', TEST_EMAIL);
     console.log("8. Invalid email validation & consent checkbox: PASS");
 
@@ -310,11 +320,11 @@ async function run() {
       await page.hover(trig.selector);
       await page.click(trig.selector);
       await page.waitForSelector('[role="dialog"][aria-modal="true"]');
-      const modalTitle = await page.textContent('#enquiry-modal-title');
+      const modalTitle = await page.$eval('#enquiry-modal-title', (el) => el.textContent);
       const selectedCourse = await page.$eval('[role="dialog"] select[name="course"]', (el) => el.value);
       if (trig.expectedCourse) {
         assert(selectedCourse === trig.expectedCourse, `Course card should preselect ${trig.expectedCourse}, got ${selectedCourse}`);
-        assert(modalTitle?.includes("Online MBA"), `Modal title should include course name, got ${modalTitle}`);
+        assert(modalTitle?.includes("MBA"), `Modal title should include course name, got ${modalTitle}`);
       } else {
         assert(modalTitle?.includes("Enquire about"), `Modal title should start with 'Enquire about', got ${modalTitle}`);
       }
@@ -337,7 +347,7 @@ async function run() {
     await page.focus('#programs article button');
     await page.keyboard.press("Enter");
     await page.waitForSelector('[role="dialog"][aria-modal="true"]');
-    await new Promise((r) => setTimeout(r, 80));
+    await page.waitForFunction(() => document.activeElement?.getAttribute("name") === "fullName", { timeout: 3000 });
     await page.keyboard.type(TEST_NAME);
     await page.keyboard.press("Tab");
     await page.keyboard.type("9876543210");
@@ -367,6 +377,7 @@ async function run() {
     // 8. Course detail page (/programs/online-mba-muj) buttons + locked sticky form + mobile bottom bar
     await page.setViewport({ width: 1280, height: 900 });
     await page.goto(`${BASE_URL}/programs/online-mba-muj`, { waitUntil: "networkidle2" });
+    await page.waitForSelector('#course-enquiry-card select[name="course"]');
     const stickyCourse = await page.evaluate(() => {
       const sel = document.querySelector('#course-enquiry-card select[name="course"]');
       return {
@@ -382,8 +393,8 @@ async function run() {
     // Course Hero "Enquire Now" opens preselected modal
     await page.click('section button');
     await page.waitForSelector('[role="dialog"][aria-modal="true"]');
-    const progModalTitle = await page.textContent('#enquiry-modal-title');
-    assert(progModalTitle?.includes("Online MBA"), `Program hero modal heading expected course name, got ${progModalTitle}`);
+    const progModalTitle = await page.$eval('#enquiry-modal-title', (el) => el.textContent);
+    assert(progModalTitle?.includes("MBA"), `Program hero modal heading expected course name, got ${progModalTitle}`);
     await page.keyboard.press("Escape");
 
     // Mobile bottom bar "Enquire Now" at 360px

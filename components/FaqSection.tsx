@@ -1,5 +1,3 @@
-"use client";
-
 import * as React from "react";
 import siteData from "@/data/site.json";
 import { Badge } from "./ui/Badge";
@@ -7,11 +5,6 @@ import { ChevronDown } from "lucide-react";
 
 export function FaqSection() {
   const { faqsSection } = siteData;
-  const [openIndex, setOpenIndex] = React.useState<number | null>(0);
-
-  const toggleAccordion = (idx: number) => {
-    setOpenIndex((current) => (current === idx ? null : idx));
-  };
 
   return (
     <section
@@ -33,49 +26,27 @@ export function FaqSection() {
         </div>
 
         <div className="space-y-3">
-          {faqsSection.faqs.map((faq, idx) => {
-            const isOpen = openIndex === idx;
-            const buttonId = `faq-btn-${idx}`;
-            const panelId = `faq-panel-${idx}`;
+          {faqsSection.faqs.map((faq, idx) => (
+            <details
+              key={idx}
+              open={idx === 0}
+              className="group bg-[var(--card)] rounded-[12px] border border-[var(--border)] overflow-hidden transition-[border-color] duration-200"
+            >
+              <summary className="list-none [&::-webkit-details-marker]:hidden w-full min-h-[56px] px-6 py-4 flex items-center justify-between text-left text-base font-semibold text-[var(--heading)] gap-4 cursor-pointer select-none transition-opacity duration-150 hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]">
+                <span>{faq.question}</span>
+                <ChevronDown
+                  className="w-5 h-5 text-[var(--primary)] shrink-0 transition-transform duration-200 group-open:rotate-180"
+                  aria-hidden="true"
+                />
+              </summary>
 
-            return (
-              <div
-                key={idx}
-                className="bg-[var(--card)] rounded-[12px] border border-[var(--border)] overflow-hidden transition-[border-color] duration-200"
-              >
-                <button
-                  id={buttonId}
-                  type="button"
-                  aria-expanded={isOpen}
-                  aria-controls={panelId}
-                  onClick={() => toggleAccordion(idx)}
-                  className="w-full min-h-[56px] px-6 py-4 flex items-center justify-between text-left text-base font-semibold text-[var(--heading)] gap-4 transition-opacity duration-150 hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]"
-                >
-                  <span>{faq.question}</span>
-                  <ChevronDown
-                    className={`w-5 h-5 text-[var(--primary)] shrink-0 transition-transform duration-200 ${
-                      isOpen ? "rotate-180" : ""
-                    }`}
-                    aria-hidden="true"
-                  />
-                </button>
-
-                {isOpen && (
-                  <div
-                    id={panelId}
-                    role="region"
-                    aria-labelledby={buttonId}
-                    className="px-6 pb-5 pt-1 text-sm text-[var(--text)] leading-relaxed border-t border-[var(--border)]"
-                  >
-                    <p className="max-w-none">{faq.answer}</p>
-                  </div>
-                )}
+              <div className="px-6 pb-5 pt-3 text-sm text-[var(--text)] leading-relaxed border-t border-[var(--border)]">
+                <p className="max-w-none">{faq.answer}</p>
               </div>
-            );
-          })}
+            </details>
+          ))}
         </div>
       </div>
     </section>
   );
 }
-

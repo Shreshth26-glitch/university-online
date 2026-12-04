@@ -55,19 +55,14 @@ export function WhySection() {
               whyIconMap[card.icon as keyof typeof whyIconMap] || Award;
 
             return (
-              <Reveal
+              <CardBlock
                 key={card.id || idx}
-                staggerIndex={idx % 6}
-                className="h-full flex flex-col"
-              >
-                <CardBlock
-                  variant="icon"
-                  title={card.title}
-                  description={card.description}
-                  icon={<IconComponent className="w-6 h-6 text-[var(--primary)]" />}
-                  className="h-full"
-                />
-              </Reveal>
+                variant="icon"
+                title={card.title}
+                description={card.description}
+                icon={<IconComponent className="w-6 h-6 text-[var(--primary)]" />}
+                className="h-full"
+              />
             );
           })}
         </div>

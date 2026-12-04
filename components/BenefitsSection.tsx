@@ -70,19 +70,14 @@ export function BenefitsSection() {
                 Laptop;
 
               return (
-                <Reveal
+                <CardBlock
                   key={item.id || idx}
-                  staggerIndex={idx % 6}
-                  className="h-full flex flex-col"
-                >
-                  <CardBlock
-                    variant="plain"
-                    title={item.title}
-                    description={item.description}
-                    icon={<IconComponent className="w-5 h-5 text-[var(--primary)]" />}
-                    className="h-full"
-                  />
-                </Reveal>
+                  variant="plain"
+                  title={item.title}
+                  description={item.description}
+                  icon={<IconComponent className="w-5 h-5 text-[var(--primary)]" />}
+                  className="h-full"
+                />
               );
             })}
           </div>
