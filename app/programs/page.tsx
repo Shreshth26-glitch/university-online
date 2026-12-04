@@ -1,14 +1,22 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import dynamic from "next/dynamic";
 import siteData from "@/data/site.json";
 import programsData from "@/data/programs.json";
+import { getProgramCardSummaries } from "@/lib/data/program-cards";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
-import { ApplyModal } from "@/components/ApplyModal";
+import { EnquiryModalHost } from "@/components/enquiry/enquiry-modal-host";
 import { FinalCtaBand } from "@/components/FinalCtaBand";
-import { DevAuditWarning } from "@/components/DevAuditWarning";
 import { ProgramsIndexClient } from "@/components/ProgramsIndexClient";
 import { ChevronRight } from "lucide-react";
+
+const DevAuditWarning =
+  process.env.NODE_ENV !== "production"
+    ? dynamic(() =>
+        import("@/components/DevAuditWarning").then((m) => m.DevAuditWarning)
+      )
+    : null;
 
 export const metadata: Metadata = {
   title: `Online Degree Programs | ${siteData.site.name}`,
@@ -27,10 +35,12 @@ export const metadata: Metadata = {
 };
 
 export default function ProgramsIndexPage() {
+  const { tabs, programs } = getProgramCardSummaries();
+
   return (
     <>
-      <DevAuditWarning />
-      <ApplyModal />
+      {DevAuditWarning && <DevAuditWarning />}
+      <EnquiryModalHost />
       <Navbar />
       <main id="main-content" className="flex-1 bg-[var(--bg)]">
         {/* Hero Header */}
@@ -69,7 +79,7 @@ export default function ProgramsIndexPage() {
         {/* Filterable Program Catalog */}
         <section className="site-section bg-[var(--bg)]" aria-label="Programs Directory">
           <div className="site-container">
-            <ProgramsIndexClient />
+            <ProgramsIndexClient tabs={tabs} programs={programs} />
           </div>
         </section>
 

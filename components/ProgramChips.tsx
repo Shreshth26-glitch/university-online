@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import programsData from "@/data/programs.json";
+import { PROGRAM_OPTIONS } from "@/lib/data/program-options";
 
 export function ProgramChips() {
   const [activeChip, setActiveChip] = React.useState<string>("");
@@ -9,7 +9,7 @@ export function ProgramChips() {
   const handleChipClick = (chipText: string) => {
     setActiveChip(chipText);
     const normalizedChip = chipText.toLowerCase().replace(/^online\s+/, "");
-    const match = programsData.programs.find(
+    const match = PROGRAM_OPTIONS.find(
       (p) =>
         p.shortName.toLowerCase().includes(normalizedChip) ||
         p.name.toLowerCase().includes(normalizedChip) ||

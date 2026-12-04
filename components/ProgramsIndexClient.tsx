@@ -1,21 +1,27 @@
 "use client";
 
 import * as React from "react";
-import programsData from "@/data/programs.json";
-import { CourseCard } from "./CourseCard";
+import { CourseCard, type ProgramItem } from "./CourseCard";
+import type { ProgramTab } from "@/lib/data/program-cards";
 
-const filterOptions = [
-  { id: "all", label: "All Programs" },
-  ...programsData.tabs.map((t) => ({ id: t.id, label: t.label })),
-];
+export function ProgramsIndexClient({
+  tabs,
+  programs,
+}: {
+  tabs: ProgramTab[];
+  programs: ProgramItem[];
+}) {
+  const filterOptions = [
+    { id: "all", label: "All Programs" },
+    ...tabs.map((t) => ({ id: t.id, label: t.label })),
+  ];
 
-export function ProgramsIndexClient() {
   const [selectedLevel, setSelectedLevel] = React.useState<string>("all");
 
   const filteredPrograms =
     selectedLevel === "all"
-      ? programsData.programs
-      : programsData.programs.filter((p) => p.level === selectedLevel);
+      ? programs
+      : programs.filter((p) => p.level === selectedLevel);
 
   return (
     <div className="space-y-8">

@@ -1,20 +1,20 @@
 "use client";
 
 import * as React from "react";
-import Link from "next/link";
-import { buildApplyUrl, trackApplyClick } from "@/lib/apply";
+import { openEnquiryModal, prefetchEnquiryModal } from "@/lib/enquiry";
 
-interface MobileApplyBarProps {
+interface MobileEnquireBarProps {
   programId: string;
   programSlug: string;
   programName: string;
   feeLabel: string;
 }
 
-export function MobileApplyBar({
+export function MobileEnquireBar({
   programSlug,
+  programName,
   feeLabel,
-}: MobileApplyBarProps) {
+}: MobileEnquireBarProps) {
   const [isHidden, setIsHidden] = React.useState(false);
 
   React.useEffect(() => {
@@ -32,44 +32,21 @@ export function MobileApplyBar({
         window.visualViewport &&
         window.visualViewport.height < window.innerHeight * 0.78;
 
-      const formEl =
-        document.getElementById("course-apply-card") ||
-        document.getElementById("lead-form");
-      let formInView = false;
-      if (formEl) {
-        const rect = formEl.getBoundingClientRect();
-        if (
-          rect.width > 0 &&
-          rect.height > 0 &&
-          rect.top < window.innerHeight &&
-          rect.bottom > 0
-        ) {
-          formInView = true;
-        }
-      }
-
-      setIsHidden(
-        Boolean(modalOpen || inputFocused || viewportShrunk || formInView)
-      );
+      setIsHidden(Boolean(modalOpen || inputFocused || viewportShrunk));
     };
 
-    checkVisibility();
+    window.addEventListener("open-enquiry-modal" as any, checkVisibility);
+    window.addEventListener("close-enquiry-modal" as any, checkVisibility);
     window.addEventListener("focusin", checkVisibility);
     window.addEventListener("focusout", checkVisibility);
-    window.addEventListener("scroll", checkVisibility, { passive: true });
-    window.addEventListener("resize", checkVisibility);
     window.visualViewport?.addEventListener("resize", checkVisibility);
 
-    const observer = new MutationObserver(checkVisibility);
-    observer.observe(document.body, { childList: true, subtree: true });
-
     return () => {
+      window.removeEventListener("open-enquiry-modal" as any, checkVisibility);
+      window.removeEventListener("close-enquiry-modal" as any, checkVisibility);
       window.removeEventListener("focusin", checkVisibility);
       window.removeEventListener("focusout", checkVisibility);
-      window.removeEventListener("scroll", checkVisibility);
-      window.removeEventListener("resize", checkVisibility);
       window.visualViewport?.removeEventListener("resize", checkVisibility);
-      observer.disconnect();
     };
   }, []);
 
@@ -92,19 +69,21 @@ export function MobileApplyBar({
           </span>
         </div>
 
-        <Link
-          href={buildApplyUrl(programSlug)}
+        <button
+          type="button"
+          onMouseEnter={() => prefetchEnquiryModal()}
+          onFocus={() => prefetchEnquiryModal()}
           onClick={() =>
-            trackApplyClick({
-              program: programSlug,
-              programSlug,
+            openEnquiryModal({
+              courseSlug: programSlug,
+              courseName: programName,
               section: "mobile_sticky_bar",
             })
           }
-          className="shrink-0 min-h-[44px] h-11 px-6 rounded-[8px] bg-[var(--primary)] text-[var(--primary-contrast)] font-semibold text-base inline-flex items-center justify-center shadow-sm transition-[transform,opacity] duration-100 active:scale-[0.98] hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]"
+          className="shrink-0 min-h-[44px] h-11 px-6 rounded-[8px] bg-[var(--primary)] text-[var(--primary-contrast)] font-semibold text-base inline-flex items-center justify-center shadow-sm transition-[transform,opacity] duration-100 active:scale-[0.98] hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] cursor-pointer"
         >
-          Apply Now
-        </Link>
+          Enquire Now
+        </button>
       </div>
     </div>
   );

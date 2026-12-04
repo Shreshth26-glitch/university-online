@@ -1,9 +1,12 @@
 "use client";
 
 import * as React from "react";
-import Link from "next/link";
 import { Button } from "@/components/ui/Button";
-import { buildApplyUrl, handleBrochureAction, trackApplyClick } from "@/lib/apply";
+import {
+  openEnquiryModal,
+  prefetchEnquiryModal,
+  handleBrochureAction,
+} from "@/lib/enquiry";
 import { Download, Share2, Check, ArrowRight } from "lucide-react";
 
 interface ProgramHeroActionsProps {
@@ -51,23 +54,25 @@ export function ProgramHeroActions({
 
   return (
     <div className="relative flex flex-wrap items-center gap-3">
-      <Link
-        href={buildApplyUrl(programSlug)}
+      <button
+        type="button"
+        onMouseEnter={() => prefetchEnquiryModal()}
+        onFocus={() => prefetchEnquiryModal()}
         onClick={() =>
-          trackApplyClick({
-            program: programSlug,
-            programSlug,
+          openEnquiryModal({
+            courseSlug: programSlug,
+            courseName: programName,
             section: "program_hero",
           })
         }
-        className="w-full sm:w-auto h-12 min-h-[48px] px-7 text-base font-semibold rounded-[8px] bg-[var(--primary)] text-[var(--primary-contrast)] hover:opacity-90 shadow-sm transition-[transform,opacity] duration-100 active:scale-[0.98] inline-flex items-center justify-center gap-2 group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]"
+        className="w-full sm:w-auto h-12 min-h-[48px] px-7 text-base font-semibold rounded-[8px] bg-[var(--primary)] text-[var(--primary-contrast)] hover:opacity-90 shadow-sm transition-[transform,opacity] duration-100 active:scale-[0.98] inline-flex items-center justify-center gap-2 group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] cursor-pointer"
       >
-        <span>Apply Now</span>
+        <span>Enquire Now</span>
         <ArrowRight
           className="w-4 h-4 transition-transform duration-150 group-hover:translate-x-1"
           aria-hidden="true"
         />
-      </Link>
+      </button>
 
       <Button
         variant="outline"

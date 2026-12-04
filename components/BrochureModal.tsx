@@ -2,24 +2,33 @@
 
 import * as React from "react";
 import { X, Download, CheckCircle2, FileText } from "lucide-react";
+import { z } from "zod";
 import { Button } from "./ui/Button";
+import { Input } from "./ui/Input";
 import {
-  SharedContactFields,
-  type SharedContactValues,
-} from "./forms/SharedLeadFields";
-import {
-  brochureFormSchema,
   fullNameSchema,
   mobileSchema,
   emailSchema,
-} from "@/lib/validation/admission";
-import { trackEvent } from "@/lib/apply";
+} from "@/lib/validation/enquiry";
+import { trackEnquiryEvent } from "@/lib/enquiry";
+
+const brochureFormSchema = z.object({
+  fullName: fullNameSchema,
+  mobile: mobileSchema,
+  email: emailSchema,
+});
+
+interface BrochureValues {
+  fullName: string;
+  mobile: string;
+  email: string;
+}
 
 export function BrochureModal() {
   const [isOpen, setIsOpen] = React.useState(false);
   const [isDownloaded, setIsDownloaded] = React.useState(false);
   const [isSubmitting, setIsSubmitting] = React.useState(false);
-  const [values, setValues] = React.useState<SharedContactValues>({
+  const [values, setValues] = React.useState<BrochureValues>({
     fullName: "",
     mobile: "",
     email: "",
@@ -108,7 +117,7 @@ export function BrochureModal() {
     };
   }, [isOpen, handleClose]);
 
-  const validateField = (field: keyof SharedContactValues, val: string) => {
+  const validateField = (field: keyof BrochureValues, val: string) => {
     const schema =
       field === "fullName"
         ? fullNameSchema
@@ -126,11 +135,7 @@ export function BrochureModal() {
     e.preventDefault();
     if (isSubmittingRef.current) return;
 
-    const parsed = brochureFormSchema.safeParse({
-      fullName: values.fullName,
-      mobile: values.mobile,
-      email: values.email || "",
-    });
+    const parsed = brochureFormSchema.safeParse(values);
 
     if (!parsed.success) {
       const nextErrors: Record<string, string> = {};
@@ -147,9 +152,8 @@ export function BrochureModal() {
     try {
       await new Promise((resolve) => setTimeout(resolve, 400));
       setIsDownloaded(true);
-      trackEvent("brochure_submit", {
-        program: programInfo.programName || "Program",
-        programSlug: programInfo.programSlug || "program",
+      trackEnquiryEvent("brochure_submit", {
+        course: programInfo.programSlug || "program",
         section: programInfo.section || "program_hero",
       });
     } finally {
@@ -175,7 +179,7 @@ export function BrochureModal() {
 
       <div
         ref={dialogRef}
-        className="relative z-10 w-full max-w-md bg-[var(--card)] rounded-[12px] border border-[var(--border)] shadow-2xl p-6 sm:p-7"
+        className="relative z-10 w-full max-w-md bg-[var(--card)] rounded-[12px] border border-[var(--border)] shadow-2xl p-6 sm:p-7 animate-step-enter"
       >
         <div className="flex items-center justify-between pb-3 mb-4 border-b border-[var(--border)]">
           <div>
@@ -224,9 +228,8 @@ export function BrochureModal() {
               )}`}
               download={`${programInfo.programSlug || "program"}-brochure-placeholder.txt`}
               onClick={() =>
-                trackEvent("download_click", {
-                  program: programInfo.programName || "Program",
-                  programSlug: programInfo.programSlug,
+                trackEnquiryEvent("download_click", {
+                  course: programInfo.programSlug,
                   section: "brochure_modal_file",
                 })
               }
@@ -241,19 +244,56 @@ export function BrochureModal() {
             </div>
           </div>
         ) : (
-          <form noValidate onSubmit={handleSubmit} className="space-y-4">
+          <form noValidate onSubmit={handleSubmit} className="space-y-3.5">
             <p className="text-xs text-[var(--text)] leading-relaxed">
               Enter your details below to receive the curriculum &amp; placeholder brochure link.
             </p>
-            <SharedContactFields
-              values={values}
-              errors={errors}
-              onChangeField={(field, val) => {
-                setValues((prev) => ({ ...prev, [field]: val }));
-                if (errors[field]) validateField(field, String(val));
+            <Input
+              label="Full Name"
+              type="text"
+              autoComplete="name"
+              placeholder="Enter your full name"
+              required
+              value={values.fullName}
+              error={errors.fullName}
+              onChange={(e) => {
+                const v = e.target.value;
+                setValues((p) => ({ ...p, fullName: v }));
+                if (errors.fullName) validateField("fullName", v);
               }}
-              onBlurField={(field) => validateField(field, String(values[field] ?? ""))}
-              showEmail
+              onBlur={() => validateField("fullName", values.fullName)}
+            />
+            <Input
+              label="Mobile Number"
+              type="tel"
+              inputMode="numeric"
+              autoComplete="tel"
+              prefixText="+91"
+              placeholder="10-digit mobile number"
+              required
+              value={values.mobile}
+              error={errors.mobile}
+              onChange={(e) => {
+                const v = e.target.value;
+                setValues((p) => ({ ...p, mobile: v }));
+                if (errors.mobile) validateField("mobile", v);
+              }}
+              onBlur={() => validateField("mobile", values.mobile)}
+            />
+            <Input
+              label="Email Address"
+              type="email"
+              autoComplete="email"
+              placeholder="name@example.com"
+              required
+              value={values.email}
+              error={errors.email}
+              onChange={(e) => {
+                const v = e.target.value;
+                setValues((p) => ({ ...p, email: v }));
+                if (errors.email) validateField("email", v);
+              }}
+              onBlur={() => validateField("email", values.email)}
             />
             <Button
               type="submit"

@@ -105,6 +105,13 @@ p {
 .site-section {
   padding-top: clamp(56px, 8vw, 112px);
   padding-bottom: clamp(56px, 8vw, 112px);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 650px;
+}
+
+footer#footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 500px;
 }
 
 /* Card hover effect on devices with hover support only */

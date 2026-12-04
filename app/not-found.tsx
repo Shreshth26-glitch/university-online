@@ -1,14 +1,14 @@
 import Link from "next/link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
-import { ApplyModal } from "@/components/ApplyModal";
+import { EnquiryModalHost } from "@/components/enquiry/enquiry-modal-host";
 import { ArrowLeft, BookOpen } from "lucide-react";
 
 export default function NotFound() {
   return (
     <>
       <Navbar />
-      <ApplyModal />
+      <EnquiryModalHost />
       <main
         id="main-content"
         className="flex-1 bg-[var(--bg)] py-20 md:py-28 flex items-center justify-center"

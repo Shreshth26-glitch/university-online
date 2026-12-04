@@ -12,8 +12,15 @@ import { Badge } from "@/components/ui/Badge";
 import { CardBlock } from "@/components/ui/card-block";
 import { CourseCard } from "@/components/CourseCard";
 import { FinalCtaBand } from "@/components/FinalCtaBand";
-import { DevAuditWarning } from "@/components/DevAuditWarning";
-import { LeadForm } from "@/components/LeadForm";
+import { DesktopCourseEnquiry } from "@/components/enquiry/desktop-course-enquiry";
+import { EnquiryModalHost } from "@/components/enquiry/enquiry-modal-host";
+
+const DevAuditWarning =
+  process.env.NODE_ENV !== "production"
+    ? dynamic(() =>
+        import("@/components/DevAuditWarning").then((m) => m.DevAuditWarning)
+      )
+    : null;
 import { ProgramHeroActions } from "@/components/program-detail/ProgramHeroActions";
 import { ProgramSubnav } from "@/components/program-detail/ProgramSubnav";
 import {
@@ -40,13 +47,10 @@ const ProgramFaqAccordion = dynamic(() =>
     (m) => m.ProgramFaqAccordion
   )
 );
-const MobileApplyBar = dynamic(() =>
-  import("@/components/program-detail/MobileApplyBar").then(
-    (m) => m.MobileApplyBar
+const MobileEnquireBar = dynamic(() =>
+  import("@/components/program-detail/MobileEnquireBar").then(
+    (m) => m.MobileEnquireBar
   )
-);
-const ApplyModal = dynamic(() =>
-  import("@/components/ApplyModal").then((m) => m.ApplyModal)
 );
 const BrochureModal = dynamic(() =>
   import("@/components/BrochureModal").then((m) => m.BrochureModal)
@@ -171,8 +175,8 @@ export default async function ProgramDetailPage({ params }: PageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
-      <DevAuditWarning programSlug={program.slug} />
-      <ApplyModal />
+      {DevAuditWarning && <DevAuditWarning programSlug={program.slug} />}
+      <EnquiryModalHost />
       <BrochureModal />
       <Navbar />
 
@@ -626,19 +630,18 @@ export default async function ProgramDetailPage({ params }: PageProps) {
 
             </div>
 
-            {/* RIGHT COLUMN: Desktop Sticky Apply Card (1024px and up, hidden on mobile/tablet) */}
+            {/* RIGHT COLUMN: Desktop Sticky Enquiry Card (1024px and up, hidden on mobile/tablet) */}
             <aside
-              id="course-apply-card"
-              aria-label="Program Application Form"
+              id="course-enquiry-card"
+              aria-label="Course Enquiry Form"
               className="hidden lg:block lg:col-span-4 lg:sticky lg:top-[176px] lg:max-h-[calc(100vh-192px)] lg:overflow-y-auto self-start scrollbar-none"
             >
-              <LeadForm
-                initialProgram={program.id}
-                lockedProgramName={program.name}
-                lockedProgramSlug={program.slug}
-                isProgramLocked
-                isCompact
+              <DesktopCourseEnquiry
+                defaultCourseSlug={program.slug}
+                lockCourse
                 sectionName="program_sticky_card"
+                title={`Enquire about ${program.shortName}`}
+                subtitle="Enter your details below and we will call you back shortly."
               />
             </aside>
 
@@ -682,12 +685,12 @@ export default async function ProgramDetailPage({ params }: PageProps) {
           programSlug={program.slug}
           programName={program.name}
           title={`Start Your ${program.shortName} Journey Today`}
-          subtitle="Speak with an academic advisor to verify eligibility, confirm cohort dates, and submit your application."
+          subtitle="Speak with an academic advisor to verify eligibility, confirm cohort dates, and get a call back."
         />
       </main>
 
       {/* Mobile & Tablet Fixed Bottom Bar */}
-      <MobileApplyBar
+      <MobileEnquireBar
         programId={program.id}
         programSlug={program.slug}
         programName={program.name}

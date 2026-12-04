@@ -1,10 +1,12 @@
 import * as React from "react";
 import programsData from "@/data/programs.json";
+import { getProgramCardSummaries } from "@/lib/data/program-cards";
 import { Reveal } from "./ui/reveal";
 import { ProgramsTabs } from "./ProgramsTabs";
 
 export function ProgramsSection() {
   const { section } = programsData;
+  const { tabs, programs } = getProgramCardSummaries();
 
   return (
     <section
@@ -30,7 +32,7 @@ export function ProgramsSection() {
         </Reveal>
 
         {/* Tabbed Catalog */}
-        <ProgramsTabs />
+        <ProgramsTabs tabs={tabs} programs={programs} />
       </div>
     </section>
   );

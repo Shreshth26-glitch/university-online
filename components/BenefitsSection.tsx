@@ -2,7 +2,7 @@ import * as React from "react";
 import siteData from "@/data/site.json";
 import { CardBlock } from "./ui/card-block";
 import { Reveal } from "./ui/reveal";
-import { ApplyNowButton } from "./ui/apply-button";
+import { EnquireButton } from "./ui/enquire-button";
 import {
   Laptop,
   Video,
@@ -51,13 +51,14 @@ export function BenefitsSection() {
               <p className="text-base text-[var(--text)] leading-relaxed mb-6">
                 {benefitsSection.subtitle}
               </p>
-              <ApplyNowButton
+              <EnquireButton
                 size="lg"
+                section="benefits"
                 className="inline-flex items-center gap-2 group"
               >
-                <span>{benefitsSection.ctaText || "Apply Now"}</span>
+                <span>{benefitsSection.ctaText || "Enquire Now"}</span>
                 <ArrowRight className="w-4 h-4 transition-transform duration-150 group-hover:translate-x-1" />
-              </ApplyNowButton>
+              </EnquireButton>
             </Reveal>
           </div>
 

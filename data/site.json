@@ -40,8 +40,8 @@
       { "id": "faqs", "label": "FAQs", "href": "#faqs" }
     ],
     "cta": {
-      "label": "Apply Now",
-      "href": "#lead-form"
+      "label": "Enquire Now",
+      "href": "#enquiry-form"
     }
   },
   "hero": {
@@ -281,7 +281,7 @@
     "eyebrow": "Learner Experience",
     "title": "Everything You Need to Succeed While Working",
     "subtitle": "Our digital learning ecosystem is tailored to empower career advancement without sacrificing your existing income.",
-    "ctaText": "Apply Now",
+    "ctaText": "Enquire Now",
     "items": [
       {
         "id": "self-paced",
@@ -334,8 +334,8 @@
     ]
   },
   "leadForm": {
-    "title": "Enquire For Admission",
-    "subtitle": "Talk to our senior academic counsellors to find the right degree, evaluate eligibility, and explore scholarship options.",
+    "title": "Enquire Now",
+    "subtitle": "Talk to our senior academic counsellors to find the right degree and get a call back.",
     "fields": {
       "fullName": {
         "label": "Full Name",
@@ -351,8 +351,8 @@
         "placeholder": "name@example.com"
       },
       "program": {
-        "label": "Select Degree / Course",
-        "placeholder": "Choose your course of interest",
+        "label": "Course",
+        "placeholder": "Select a course",
         "options": [
           { "value": "mba-muj", "label": "Online MBA – Manipal University Jaipur" },
           { "value": "mba-mahe", "label": "Online MBA – MAHE (Working Professionals)" },
@@ -369,17 +369,17 @@
         ]
       },
       "consent": {
-        "label": "I authorize Online Manipal representatives to contact me via Call, SMS, WhatsApp, or Email regarding admissions and degree programs."
+        "label": "I agree to be contacted about this enquiry"
       }
     },
-    "submitButton": "Request A Callback",
-    "submittingButton": "Submitting details...",
+    "submitButton": "Request a Call Back",
+    "submittingButton": "Requesting a call back...",
     "successMessage": {
-      "title": "Inquiry Submitted Successfully!",
-      "description": "Thank you for connecting with Online Manipal. An expert academic counsellor will call you shortly to assist with syllabus, eligibility, and scholarship details."
+      "title": "Thanks, we will contact you shortly",
+      "description": "An expert academic counsellor will call you back shortly with syllabus, eligibility, and scholarship details."
     },
     "errorMessage": {
-      "title": "Submission Failed",
+      "title": "Enquiry Failed",
       "description": "An unexpected error occurred. Please verify your details and try again."
     }
   },
@@ -737,7 +737,7 @@
           { "label": "Learner Reviews", "href": "/#reviews" },
           { "label": "Why Online Manipal", "href": "/#why" },
           { "label": "Benefits & LMS", "href": "/#benefits" },
-          { "label": "Enquire For Admission", "href": "/#lead-form" },
+          { "label": "Enquire Now", "href": "/#enquiry-form" },
           { "label": "Help Center & FAQs", "href": "/#faqs" }
         ]
       }
@@ -745,7 +745,7 @@
     "compliance": "Disclaimer: All online degree and certificate programs offered via the Online Manipal platform are entitled by the University Grants Commission (UGC) and approved by respective statutory bodies under applicable Open and Distance Learning and Online Education guidelines.",
     "copyright": "© 2026 Online Manipal. ALL RIGHTS RESERVED.",
     "bottomLinks": [
-      { "label": "Privacy Policy", "href": "#" },
+      { "label": "Privacy Policy", "href": "/privacy-policy" },
       { "label": "Terms of Service", "href": "#" },
       { "label": "Refund & Cancellation Policy", "href": "#" },
       { "label": "UGC Entitlement Compliance", "href": "#" }

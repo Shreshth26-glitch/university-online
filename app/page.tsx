@@ -12,14 +12,21 @@ import { StatsRow } from "@/components/StatsRow";
 import { FaqSection } from "@/components/FaqSection";
 import { FinalCtaBand } from "@/components/FinalCtaBand";
 import { Footer } from "@/components/Footer";
-import { DevAuditWarning } from "@/components/DevAuditWarning";
-import { ApplyModal } from "@/components/ApplyModal";
+import { EnquiryModalHost } from "@/components/enquiry/enquiry-modal-host";
+import dynamic from "next/dynamic";
+
+const DevAuditWarning =
+  process.env.NODE_ENV !== "production"
+    ? dynamic(() =>
+        import("@/components/DevAuditWarning").then((m) => m.DevAuditWarning)
+      )
+    : null;
 
 export default function Home() {
   return (
     <>
-      <DevAuditWarning />
-      <ApplyModal />
+      {DevAuditWarning && <DevAuditWarning />}
+      <EnquiryModalHost />
       <Navbar />
       <main id="main-content" className="flex-1">
         <Hero />

@@ -13,11 +13,22 @@ export interface SelectProps
   placeholder?: string;
   error?: string;
   helperText?: string;
+  compact?: boolean;
 }
 
 export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
   (
-    { className, label, options, placeholder, error, helperText, id, ...props },
+    {
+      className,
+      label,
+      options,
+      placeholder,
+      error,
+      helperText,
+      compact = false,
+      id,
+      ...props
+    },
     ref
   ) => {
     const selectId = id || React.useId();
@@ -25,7 +36,12 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
     const helperId = `${selectId}-helper`;
 
     return (
-      <div className="w-full max-w-full min-w-0 space-y-1.5">
+      <div
+        className={cn(
+          "w-full max-w-full min-w-0",
+          compact ? "space-y-1" : "space-y-1.5"
+        )}
+      >
         {label && (
           <label
             htmlFor={selectId}

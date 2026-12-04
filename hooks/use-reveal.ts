@@ -8,105 +8,100 @@ export interface UseRevealOptions {
   enabled?: boolean;
 }
 
-// Single shared IntersectionObserver instance
 let sharedObserver: IntersectionObserver | null = null;
-const observerCallbacks = new Map<Element, () => void>();
+const observerHandlers = new Map<
+  Element,
+  (isIntersecting: boolean) => void
+>();
 
-let cachedPrefersReducedMotion: boolean | null = null;
 function getPrefersReducedMotion(): boolean {
-  if (cachedPrefersReducedMotion !== null) return cachedPrefersReducedMotion;
   if (typeof window === "undefined" || !window.matchMedia) return false;
-  cachedPrefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  return cachedPrefersReducedMotion;
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
 function getSharedObserver(): IntersectionObserver | null {
-  if (typeof window === "undefined" || !("IntersectionObserver" in window)) return null;
+  if (typeof window === "undefined" || !("IntersectionObserver" in window)) {
+    return null;
+  }
   if (!sharedObserver) {
     sharedObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const cb = observerCallbacks.get(entry.target);
-            if (cb) {
-              cb();
-              observerCallbacks.delete(entry.target);
-              sharedObserver?.unobserve(entry.target);
-            }
+          const handler = observerHandlers.get(entry.target);
+          if (handler) {
+            handler(entry.isIntersecting);
           }
         });
       },
       {
-        threshold: 0.15,
-        rootMargin: "0px 0px -30px 0px",
+        threshold: 0.12,
+        rootMargin: "0px 0px -24px 0px",
       }
     );
   }
   return sharedObserver;
 }
 
+/**
+ * Scroll-reveal hook using passive async IntersectionObserver callbacks without
+ * forced synchronous layout reads (getBoundingClientRect) or mount re-renders.
+ */
 export function useReveal({
   staggerIndex = 0,
   enabled = true,
 }: UseRevealOptions = {}) {
   const ref = React.useRef<HTMLDivElement | null>(null);
-  const [revealed, setRevealed] = React.useState(false);
-  const [isClient, setIsClient] = React.useState(false);
+  const cappedIndex = Math.min(Math.max(0, staggerIndex), 5);
+  const delayMs = cappedIndex * 60;
 
   React.useEffect(() => {
-    setIsClient(true);
-
-    if (!enabled || getPrefersReducedMotion()) {
-      setRevealed(true);
-      return;
-    }
-
     const element = ref.current;
-    if (!element) return;
+    if (!element || !enabled || getPrefersReducedMotion()) return;
 
     const observer = getSharedObserver();
-    if (!observer) {
-      setRevealed(true);
-      return;
-    }
+    if (!observer) return;
 
-    observerCallbacks.set(element, () => {
-      setRevealed(true);
+    let initialized = false;
+
+    observerHandlers.set(element, (isIntersecting) => {
+      if (!initialized) {
+        initialized = true;
+        if (isIntersecting) {
+          // Already in view on initial observation: keep visible and stop observing
+          observerHandlers.delete(element);
+          observer.unobserve(element);
+          return;
+        }
+        // Below the fold on initial load: arm entrance transition cleanly
+        element.style.opacity = "0";
+        element.style.transform = "translateY(16px)";
+        element.style.transitionProperty = "opacity, transform";
+        element.style.transitionDuration = "400ms";
+        element.style.transitionTimingFunction = "cubic-bezier(0.16, 1, 0.3, 1)";
+        element.style.transitionDelay = `${delayMs}ms`;
+        return;
+      }
+
+      if (isIntersecting) {
+        element.style.opacity = "1";
+        element.style.transform = "translateY(0)";
+        observerHandlers.delete(element);
+        observer.unobserve(element);
+      }
     });
 
     observer.observe(element);
 
     return () => {
-      observerCallbacks.delete(element);
-      observer.unobserve(element);
+      observerHandlers.delete(element);
+      sharedObserver?.unobserve(element);
     };
-  }, [enabled]);
-
-  // Stagger between siblings capped at 6 items (60ms each, max 300ms)
-  const cappedIndex = Math.min(Math.max(0, staggerIndex), 5);
-  const delayMs = cappedIndex * 60;
-
-  // Before hydration: fully visible (SSR-safe, no flash, zero layout shift)
-  if (!isClient || getPrefersReducedMotion()) {
-    return {
-      ref,
-      isRevealed: true,
-      style: {},
-      className: "",
-    };
-  }
+  }, [enabled, delayMs]);
 
   return {
     ref,
-    isRevealed: revealed,
-    style: {
-      transitionProperty: "opacity, transform",
-      transitionDuration: "400ms",
-      transitionTimingFunction: "cubic-bezier(0.16, 1, 0.3, 1)",
-      transitionDelay: revealed ? `${delayMs}ms` : "0ms",
-      transform: revealed ? "translateY(0)" : "translateY(16px)",
-      opacity: revealed ? 1 : 0,
-    },
-    className: "will-change-[transform,opacity]",
+    isRevealed: true,
+    style: {} as React.CSSProperties,
+    className: "",
   };
 }

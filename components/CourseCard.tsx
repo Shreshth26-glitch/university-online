@@ -1,10 +1,8 @@
-"use client";
-
 import * as React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Badge } from "./ui/Badge";
-import { ApplyNowButton } from "./ui/apply-button";
+import { EnquireButton } from "./ui/enquire-button";
 import {
   Clock,
   CreditCard,
@@ -147,9 +145,9 @@ export function CourseCard({ program }: CourseCardProps) {
         </div>
       </div>
 
-      {/* Two Action Buttons: Apply Now and View Details */}
+      {/* Two Action Buttons: Enquire Now and View Details */}
       <div className="p-5 sm:p-6 pt-4 mt-4 flex flex-col sm:flex-row items-center gap-2.5 border-t border-[var(--border)]">
-        <ApplyNowButton
+        <EnquireButton
           variant="primary"
           size="md"
           programValue={program.id}
@@ -158,8 +156,8 @@ export function CourseCard({ program }: CourseCardProps) {
           section="programs"
           className="w-full sm:flex-1"
         >
-          Apply Now
-        </ApplyNowButton>
+          Enquire Now
+        </EnquireButton>
 
         <Link
           href={`/programs/${program.slug}`}

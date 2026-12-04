@@ -1,23 +1,21 @@
 "use client";
 
 import * as React from "react";
-import Link from "next/link";
 import { cn } from "@/lib/utils";
-import { buildApplyUrl, trackApplyClick } from "@/lib/apply";
+import { openEnquiryModal, prefetchEnquiryModal } from "@/lib/enquiry";
 
-export interface ApplyNowButtonProps
-  extends React.AnchorHTMLAttributes<HTMLAnchorElement> {
+export interface EnquireButtonProps
+  extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   programValue?: string;
   programSlug?: string;
   programName?: string;
   section?: string;
-  lockProgram?: boolean;
   size?: "sm" | "md" | "lg";
   variant?: "primary" | "secondary" | "outline" | "ghost";
 }
 
-export function ApplyNowButton({
-  children = "Apply Now",
+export function EnquireButton({
+  children = "Enquire Now",
   programValue,
   programSlug,
   programName,
@@ -26,10 +24,11 @@ export function ApplyNowButton({
   variant = "primary",
   className,
   onClick,
+  onMouseEnter,
+  onFocus,
   ...props
-}: ApplyNowButtonProps) {
-  const targetSlug = programSlug || programValue;
-  const href = buildApplyUrl(targetSlug);
+}: EnquireButtonProps) {
+  const resolvedSlug = programSlug || programValue;
 
   const baseStyles =
     "inline-flex items-center justify-center font-semibold rounded-[8px] transition-[transform,opacity] duration-100 ease-in-out cursor-pointer select-none active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]";
@@ -52,12 +51,20 @@ export function ApplyNowButton({
   };
 
   return (
-    <Link
-      href={href}
+    <button
+      type="button"
+      onMouseEnter={(e) => {
+        prefetchEnquiryModal();
+        onMouseEnter?.(e);
+      }}
+      onFocus={(e) => {
+        prefetchEnquiryModal();
+        onFocus?.(e);
+      }}
       onClick={(e) => {
-        trackApplyClick({
-          program: targetSlug || programName || "general",
-          programSlug: targetSlug,
+        openEnquiryModal({
+          courseSlug: resolvedSlug,
+          courseName: programName,
           section,
         });
         onClick?.(e);
@@ -66,6 +73,6 @@ export function ApplyNowButton({
       {...props}
     >
       {children}
-    </Link>
+    </button>
   );
 }

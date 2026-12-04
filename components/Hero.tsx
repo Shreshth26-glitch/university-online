@@ -1,7 +1,7 @@
 import * as React from "react";
 import siteData from "@/data/site.json";
 import { Badge } from "./ui/Badge";
-import { LeadForm } from "./LeadForm";
+import { DynamicEnquiryForm } from "./enquiry/dynamic-enquiry-form";
 import { ProgramChips } from "./ProgramChips";
 import { ShieldCheck, Star } from "lucide-react";
 
@@ -10,7 +10,8 @@ export function Hero() {
     <section className="relative bg-[var(--bg)] overflow-hidden">
       {/* Background radial glow */}
       <div
-        className="pointer-events-none absolute -top-40 right-0 w-[550px] h-[550px] rounded-full bg-[var(--tint)] opacity-70 blur-3xl"
+        className="pointer-events-none absolute -top-40 right-0 w-[550px] h-[550px] rounded-full opacity-70"
+        style={{ background: "radial-gradient(circle, var(--tint) 0%, transparent 70%)" }}
         aria-hidden="true"
       />
 
@@ -77,9 +78,14 @@ export function Hero() {
 
           </div>
 
-          {/* Right Column: Interactive Lead Form Card */}
+          {/* Right Column: Interactive Enquiry Form Card */}
           <div className="lg:col-span-5 w-full max-w-full min-w-0">
-            <LeadForm />
+            <DynamicEnquiryForm
+              id="enquiry-form"
+              title={siteData.leadForm.title}
+              subtitle={siteData.leadForm.subtitle}
+              sectionName="hero"
+            />
           </div>
 
         </div>

@@ -1,5 +1,5 @@
 import * as React from "react";
-import { ApplyNowButton } from "./ui/apply-button";
+import { EnquireButton } from "./ui/enquire-button";
 
 export interface FinalCtaBandProps {
   programValue?: string;
@@ -14,12 +14,12 @@ export function FinalCtaBand({
   programSlug,
   programName,
   title = "Take the Next Step in Your Professional Career",
-  subtitle = "Admissions inquiries are open for upcoming academic cohorts. Connect with academic counseling, review eligibility, and get started.",
+  subtitle = "Enquiries are open for upcoming academic cohorts. Connect with academic counselling, review eligibility, and request a call back.",
 }: FinalCtaBandProps = {}) {
   return (
     <aside
       className="bg-[var(--primary)] text-[var(--primary-contrast)] py-14 md:py-20 select-none"
-      aria-label="Call to Action: Begin Your Academic Journey"
+      aria-label="Call to Action: Request Course Information"
     >
       <div className="site-container text-center max-w-3xl mx-auto">
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight mb-3 text-[var(--primary-contrast)]">
@@ -29,17 +29,16 @@ export function FinalCtaBand({
           {subtitle}
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <ApplyNowButton
+          <EnquireButton
             size="lg"
             programValue={programValue}
             programSlug={programSlug}
             programName={programName}
-            lockProgram={Boolean(programValue)}
             section="final_cta"
             className="w-full sm:w-auto bg-white text-[var(--primary)] hover:bg-white/95 hover:shadow-lg focus-visible:outline-white font-bold px-8"
           >
-            Apply Now
-          </ApplyNowButton>
+            Enquire Now
+          </EnquireButton>
         </div>
       </div>
     </aside>

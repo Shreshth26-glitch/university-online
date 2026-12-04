@@ -7,7 +7,7 @@ import siteData from "@/data/site.json";
 import { Button } from "./ui/Button";
 import { Phone, Mail, Menu, X, ArrowUpRight } from "lucide-react";
 import { scrollToSection } from "@/lib/scroll";
-import { trackApplyClick } from "@/lib/apply";
+import { openEnquiryModal, prefetchEnquiryModal } from "@/lib/enquiry";
 
 export function Navbar() {
   const pathname = usePathname();
@@ -132,7 +132,7 @@ export function Navbar() {
       <div className="hidden lg:block border-b border-[var(--border)] bg-[var(--bg-alt)] text-xs text-[var(--text)]">
         <div className="site-container h-9 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-[var(--primary)] animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-[var(--primary)]" />
             <span className="font-semibold text-[var(--heading)]">
               {siteData.navigation.topBar.announcement}
             </span>
@@ -228,24 +228,28 @@ export function Navbar() {
 
           {/* Desktop CTA Button */}
           <div className="hidden lg:flex items-center gap-3">
-            <Link
-              href="/apply"
-              onClick={() => trackApplyClick({ section: "navbar" })}
-              className="inline-flex items-center justify-center font-semibold rounded-[8px] transition-[transform,opacity] duration-100 ease-in-out active:scale-[0.98] bg-[var(--primary)] text-[var(--primary-contrast)] hover:opacity-90 shadow-sm h-11 px-5 text-base min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]"
+            <button
+              type="button"
+              onMouseEnter={() => prefetchEnquiryModal()}
+              onFocus={() => prefetchEnquiryModal()}
+              onClick={() => openEnquiryModal({ section: "navbar" })}
+              className="inline-flex items-center justify-center font-semibold rounded-[8px] transition-[transform,opacity] duration-100 ease-in-out active:scale-[0.98] bg-[var(--primary)] text-[var(--primary-contrast)] hover:opacity-90 shadow-sm h-11 px-5 text-base min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] cursor-pointer"
             >
               {siteData.navigation.cta.label}
-            </Link>
+            </button>
           </div>
 
           {/* Mobile menu trigger */}
           <div className="flex lg:hidden items-center gap-2">
-            <Link
-              href="/apply"
-              onClick={() => trackApplyClick({ section: "navbar_mobile" })}
-              className="inline-flex items-center justify-center font-semibold rounded-[8px] transition-[transform,opacity] duration-100 ease-in-out active:scale-[0.98] bg-[var(--primary)] text-[var(--primary-contrast)] hover:opacity-90 shadow-sm h-11 px-4 text-sm min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]"
+            <button
+              type="button"
+              onMouseEnter={() => prefetchEnquiryModal()}
+              onFocus={() => prefetchEnquiryModal()}
+              onClick={() => openEnquiryModal({ section: "navbar_mobile" })}
+              className="inline-flex items-center justify-center font-semibold rounded-[8px] transition-[transform,opacity] duration-100 ease-in-out active:scale-[0.98] bg-[var(--primary)] text-[var(--primary-contrast)] hover:opacity-90 shadow-sm h-11 px-4 text-sm min-h-[44px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] cursor-pointer whitespace-nowrap"
             >
-              Apply
-            </Link>
+              Enquire Now
+            </button>
             <button
               ref={openButtonRef}
               type="button"
@@ -320,16 +324,18 @@ export function Navbar() {
             </div>
 
             <div className="pt-6 mt-6 border-t border-[var(--border)] space-y-4">
-              <Link
-                href="/apply"
+              <button
+                type="button"
+                onMouseEnter={() => prefetchEnquiryModal()}
+                onFocus={() => prefetchEnquiryModal()}
                 onClick={() => {
                   setMobileMenuOpen(false);
-                  trackApplyClick({ section: "navbar_drawer" });
+                  openEnquiryModal({ section: "navbar_drawer" });
                 }}
-                className="w-full h-12 min-h-[48px] px-7 text-base font-semibold rounded-[8px] bg-[var(--primary)] text-[var(--primary-contrast)] hover:opacity-90 shadow-sm inline-flex items-center justify-center transition-[transform,opacity] duration-100 active:scale-[0.98]"
+                className="w-full h-12 min-h-[48px] px-7 text-base font-semibold rounded-[8px] bg-[var(--primary)] text-[var(--primary-contrast)] hover:opacity-90 shadow-sm inline-flex items-center justify-center transition-[transform,opacity] duration-100 active:scale-[0.98] cursor-pointer"
               >
                 {siteData.navigation.cta.label}
-              </Link>
+              </button>
 
               <div className="p-4 rounded-[12px] bg-[var(--bg-alt)] border border-[var(--border)] text-sm space-y-2">
                 <div className="font-semibold text-[var(--heading)]">Admissions Helpline</div>

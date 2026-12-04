@@ -1,11 +1,16 @@
 "use client";
 
 import * as React from "react";
-import programsData from "@/data/programs.json";
-import { CourseCard } from "./CourseCard";
+import { CourseCard, type ProgramItem } from "./CourseCard";
+import type { ProgramTab } from "@/lib/data/program-cards";
 
-export function ProgramsTabs() {
-  const { tabs, programs } = programsData;
+export function ProgramsTabs({
+  tabs,
+  programs,
+}: {
+  tabs: ProgramTab[];
+  programs: ProgramItem[];
+}) {
   const [activeTabId, setActiveTabId] = React.useState<string>("masters");
   const tabListRef = React.useRef<HTMLDivElement>(null);
 

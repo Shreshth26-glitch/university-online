@@ -7,16 +7,35 @@ export interface InputProps
   error?: string;
   helperText?: string;
   prefixText?: string;
+  compact?: boolean;
 }
 
 export const Input = React.forwardRef<HTMLInputElement, InputProps>(
-  ({ className, label, error, helperText, prefixText, id, type = "text", ...props }, ref) => {
+  (
+    {
+      className,
+      label,
+      error,
+      helperText,
+      prefixText,
+      compact = false,
+      id,
+      type = "text",
+      ...props
+    },
+    ref
+  ) => {
     const inputId = id || React.useId();
     const errorId = `${inputId}-error`;
     const helperId = `${inputId}-helper`;
 
     return (
-      <div className="w-full max-w-full min-w-0 space-y-1.5">
+      <div
+        className={cn(
+          "w-full max-w-full min-w-0",
+          compact ? "space-y-1" : "space-y-1.5"
+        )}
+      >
         {label && (
           <label
             htmlFor={inputId}
